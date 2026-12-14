@@ -10,6 +10,26 @@
     "iso": 86
   },
   {
+    "countryCode": 40,
+    "isoCode2": "AT",
+    "mcc": 901,
+    "mnc": 76,
+    "mccMnc": 90176,
+    "network": "A1",
+    "countryName": "Austria",
+    "iso": 40
+  },
+  {
+    "countryCode": 40,
+    "isoCode2": "AT",
+    "mcc": 901,
+    "mnc": 76,
+    "mccMnc": 90176,
+    "network": "A1",
+    "countryName": "Austria",
+    "iso": 40
+  },
+  {
     "countryCode": 238,
     "isoCode2": "FK",
     "mcc": 750,
@@ -106,6 +126,16 @@
     "mnc": 2,
     "mccMnc": 74602,
     "network": "Telecommunications Company Suriname (Telesur)",
+    "countryName": "Suriname",
+    "iso": 740
+  },
+  {
+    "countryCode": 740,
+    "isoCode2": "SR",
+    "mcc": 746,
+    "mnc": 1,
+    "mccMnc": 74601,
+    "network": "Telesur",
     "countryName": "Suriname",
     "iso": 740
   },
@@ -236,6 +266,16 @@
     "mnc": 2,
     "mccMnc": 738002,
     "network": "Guyana Telephone & Telegraph Co.",
+    "countryName": "Guyana",
+    "iso": 328
+  },
+  {
+    "countryCode": 328,
+    "isoCode2": "GY",
+    "mcc": 738,
+    "mnc": 2,
+    "mccMnc": 73802,
+    "network": "Cellink Plus",
     "countryName": "Guyana",
     "iso": 328
   },
@@ -1800,6 +1840,36 @@
     "iso": 152
   },
   {
+    "countryCode": 152,
+    "isoCode2": "CL",
+    "mcc": 730,
+    "mnc": 0,
+    "mccMnc": 73000,
+    "network": "TESAM SA",
+    "countryName": "Chile",
+    "iso": 152
+  },
+  {
+    "countryCode": 152,
+    "isoCode2": "CL",
+    "mcc": 730,
+    "mnc": 0,
+    "mccMnc": 73000,
+    "network": "TESAM SA",
+    "countryName": "Chile",
+    "iso": 152
+  },
+  {
+    "countryCode": 152,
+    "isoCode2": "CL",
+    "mcc": 730,
+    "mnc": 0,
+    "mccMnc": 73000,
+    "network": "TESAM SA",
+    "countryName": "Chile",
+    "iso": 152
+  },
+  {
     "countryCode": 76,
     "isoCode2": "BR",
     "mcc": 724,
@@ -2063,6 +2133,26 @@
     "countryCode": 76,
     "isoCode2": "BR",
     "mcc": 724,
+    "mnc": 26,
+    "mccMnc": 72426,
+    "network": "AmericaNet",
+    "countryName": "Brazil",
+    "iso": 76
+  },
+  {
+    "countryCode": 76,
+    "isoCode2": "BR",
+    "mcc": 724,
+    "mnc": 26,
+    "mccMnc": 72426,
+    "network": "AmericaNet",
+    "countryName": "Brazil",
+    "iso": 76
+  },
+  {
+    "countryCode": 76,
+    "isoCode2": "BR",
+    "mcc": 724,
     "mnc": 24,
     "mccMnc": 72424,
     "network": "Amazonia Celular",
@@ -2096,6 +2186,26 @@
     "mnc": 23,
     "mccMnc": 72423,
     "network": "Telefônica Brasil S.A.",
+    "countryName": "Brazil",
+    "iso": 76
+  },
+  {
+    "countryCode": 76,
+    "isoCode2": "BR",
+    "mcc": 724,
+    "mnc": 19,
+    "mccMnc": 72419,
+    "network": "Vivo",
+    "countryName": "Brazil",
+    "iso": 76
+  },
+  {
+    "countryCode": 76,
+    "isoCode2": "BR",
+    "mcc": 724,
+    "mnc": 19,
+    "mccMnc": 72419,
+    "network": "Vivo",
     "countryName": "Brazil",
     "iso": 76
   },
@@ -2183,6 +2293,26 @@
     "countryCode": 76,
     "isoCode2": "BR",
     "mcc": 724,
+    "mnc": 12,
+    "mccMnc": 72412,
+    "network": "Claro",
+    "countryName": "Brazil",
+    "iso": 76
+  },
+  {
+    "countryCode": 76,
+    "isoCode2": "BR",
+    "mcc": 724,
+    "mnc": 12,
+    "mccMnc": 72412,
+    "network": "Claro",
+    "countryName": "Brazil",
+    "iso": 76
+  },
+  {
+    "countryCode": 76,
+    "isoCode2": "BR",
+    "mcc": 724,
     "mnc": 11,
     "mccMnc": 72411,
     "network": "Telefônica Brasil S.A.",
@@ -2216,6 +2346,46 @@
     "mnc": 10,
     "mccMnc": 72410,
     "network": "Telefônica Brasil S.A.",
+    "countryName": "Brazil",
+    "iso": 76
+  },
+  {
+    "countryCode": 76,
+    "isoCode2": "BR",
+    "mcc": 724,
+    "mnc": 8,
+    "mccMnc": 72408,
+    "network": "TIM",
+    "countryName": "Brazil",
+    "iso": 76
+  },
+  {
+    "countryCode": 76,
+    "isoCode2": "BR",
+    "mcc": 724,
+    "mnc": 8,
+    "mccMnc": 72408,
+    "network": "TIM",
+    "countryName": "Brazil",
+    "iso": 76
+  },
+  {
+    "countryCode": 76,
+    "isoCode2": "BR",
+    "mcc": 724,
+    "mnc": 7,
+    "mccMnc": 72407,
+    "network": "CTBC/Triangulo",
+    "countryName": "Brazil",
+    "iso": 76
+  },
+  {
+    "countryCode": 76,
+    "isoCode2": "BR",
+    "mcc": 724,
+    "mnc": 7,
+    "mccMnc": 72407,
+    "network": "CTBC/Triangulo",
     "countryName": "Brazil",
     "iso": 76
   },
@@ -2423,6 +2593,36 @@
     "countryCode": 32,
     "isoCode2": "AR",
     "mcc": 722,
+    "mnc": 340,
+    "mccMnc": 722340,
+    "network": "Telecom Personal S.A.",
+    "countryName": "Argentina",
+    "iso": 32
+  },
+  {
+    "countryCode": 32,
+    "isoCode2": "AR",
+    "mcc": 722,
+    "mnc": 340,
+    "mccMnc": 722340,
+    "network": "Telecom Personal S.A.",
+    "countryName": "Argentina",
+    "iso": 32
+  },
+  {
+    "countryCode": 32,
+    "isoCode2": "AR",
+    "mcc": 722,
+    "mnc": 340,
+    "mccMnc": 722340,
+    "network": "Telecom Personal S.A.",
+    "countryName": "Argentina",
+    "iso": 32
+  },
+  {
+    "countryCode": 32,
+    "isoCode2": "AR",
+    "mcc": 722,
     "mnc": 330,
     "mccMnc": 722330,
     "network": "AMX Argentina S.A.",
@@ -2688,6 +2888,46 @@
     "network": "Telefónica Móviles Argentina S.A.",
     "countryName": "Argentina",
     "iso": 32
+  },
+  {
+    "countryCode": 32,
+    "isoCode2": "AR",
+    "mcc": 722,
+    "mnc": 7,
+    "mccMnc": 722007,
+    "network": "Movistar",
+    "countryName": "Argentina",
+    "iso": 32
+  },
+  {
+    "countryCode": 32,
+    "isoCode2": "AR",
+    "mcc": 722,
+    "mnc": 7,
+    "mccMnc": 722007,
+    "network": "Movistar",
+    "countryName": "Argentina",
+    "iso": 32
+  },
+  {
+    "countryCode": 32,
+    "isoCode2": "AR",
+    "mcc": 722,
+    "mnc": 7,
+    "mccMnc": 722007,
+    "network": "Movistar",
+    "countryName": "Argentina",
+    "iso": 32
+  },
+  {
+    "countryCode": 604,
+    "isoCode2": "PE",
+    "mcc": 716,
+    "mnc": 20,
+    "mccMnc": 71620,
+    "network": "Claro /Amer.Mov./TIM",
+    "countryName": "Peru",
+    "iso": 604
   },
   {
     "countryCode": 604,
@@ -2740,12 +2980,42 @@
     "iso": 604
   },
   {
+    "countryCode": 604,
+    "isoCode2": "PE",
+    "mcc": 716,
+    "mnc": 2,
+    "mccMnc": 71602,
+    "network": "GlobalStar",
+    "countryName": "Peru",
+    "iso": 604
+  },
+  {
+    "countryCode": 604,
+    "isoCode2": "PE",
+    "mcc": 716,
+    "mnc": 1,
+    "mccMnc": 71601,
+    "network": "GlobalStar",
+    "countryName": "Peru",
+    "iso": 604
+  },
+  {
     "countryCode": 591,
     "isoCode2": "PA",
     "mcc": 714,
     "mnc": 20,
     "mccMnc": 714020,
     "network": "Telefónica Móviles de Panama S.A",
+    "countryName": "Panama",
+    "iso": 591
+  },
+  {
+    "countryCode": 591,
+    "isoCode2": "PA",
+    "mcc": 714,
+    "mnc": 20,
+    "mccMnc": 71420,
+    "network": "Movistar",
     "countryName": "Panama",
     "iso": 591
   },
@@ -4643,6 +4913,16 @@
     "countryCode": 706,
     "isoCode2": "SO",
     "mcc": 637,
+    "mnc": 19,
+    "mccMnc": 63719,
+    "network": "HorTel",
+    "countryName": "Somalia",
+    "iso": 706
+  },
+  {
+    "countryCode": 706,
+    "isoCode2": "SO",
+    "mcc": 637,
     "mnc": 10,
     "mccMnc": 63710,
     "network": "NationLink Telecom",
@@ -4668,6 +4948,16 @@
     "network": "Telesom",
     "countryName": "Somalia",
     "iso": 706
+  },
+  {
+    "countryCode": 231,
+    "isoCode2": "ET",
+    "mcc": 636,
+    "mnc": 2,
+    "mccMnc": 63602,
+    "network": "Safaricom",
+    "countryName": "Ethiopia",
+    "iso": 231
   },
   {
     "countryCode": 231,
@@ -4743,6 +5033,26 @@
     "countryCode": 729,
     "isoCode2": "SD",
     "mcc": 634,
+    "mnc": 22,
+    "mccMnc": 63422,
+    "network": "MTN",
+    "countryName": "Sudan",
+    "iso": 729
+  },
+  {
+    "countryCode": 729,
+    "isoCode2": "SD",
+    "mcc": 634,
+    "mnc": 15,
+    "mccMnc": 63415,
+    "network": "Sudani One",
+    "countryName": "Sudan",
+    "iso": 729
+  },
+  {
+    "countryCode": 729,
+    "isoCode2": "SD",
+    "mcc": 634,
     "mnc": 9,
     "mccMnc": 63409,
     "network": "NEC",
@@ -4753,9 +5063,29 @@
     "countryCode": 729,
     "isoCode2": "SD",
     "mcc": 634,
+    "mnc": 8,
+    "mccMnc": 63408,
+    "network": "Canar Telecom",
+    "countryName": "Sudan",
+    "iso": 729
+  },
+  {
+    "countryCode": 729,
+    "isoCode2": "SD",
+    "mcc": 634,
     "mnc": 7,
     "mccMnc": 63407,
     "network": "Sudatel Group",
+    "countryName": "Sudan",
+    "iso": 729
+  },
+  {
+    "countryCode": 729,
+    "isoCode2": "SD",
+    "mcc": 634,
+    "mnc": 6,
+    "mccMnc": 63406,
+    "network": "ZAIN/Mobitel",
     "countryName": "Sudan",
     "iso": 729
   },
@@ -4796,6 +5126,16 @@
     "mnc": 1,
     "mccMnc": 63401,
     "network": "Zain Group - Sudan",
+    "countryName": "Sudan",
+    "iso": 729
+  },
+  {
+    "countryCode": 729,
+    "isoCode2": "SD",
+    "mcc": 634,
+    "mnc": 0,
+    "mccMnc": 63400,
+    "network": "Canar Telecom",
     "countryName": "Sudan",
     "iso": 729
   },
@@ -4976,6 +5316,16 @@
     "mnc": 7,
     "mccMnc": 62907,
     "network": "Warid Telecom",
+    "countryName": "Republic of the Congo",
+    "iso": 178
+  },
+  {
+    "countryCode": 178,
+    "isoCode2": "CG",
+    "mcc": 629,
+    "mnc": 2,
+    "mccMnc": 62902,
+    "network": "Azur SA (ETC)",
     "countryName": "Republic of the Congo",
     "iso": 178
   },
@@ -5413,6 +5763,36 @@
     "countryCode": 148,
     "isoCode2": "TD",
     "mcc": 622,
+    "mnc": 4,
+    "mccMnc": 62204,
+    "network": "Salam/Sotel",
+    "countryName": "Chad",
+    "iso": 148
+  },
+  {
+    "countryCode": 148,
+    "isoCode2": "TD",
+    "mcc": 622,
+    "mnc": 4,
+    "mccMnc": 62204,
+    "network": "Salam/Sotel",
+    "countryName": "Chad",
+    "iso": 148
+  },
+  {
+    "countryCode": 148,
+    "isoCode2": "TD",
+    "mcc": 622,
+    "mnc": 4,
+    "mccMnc": 62204,
+    "network": "Salam/Sotel",
+    "countryName": "Chad",
+    "iso": 148
+  },
+  {
+    "countryCode": 148,
+    "isoCode2": "TD",
+    "mcc": 622,
     "mnc": 3,
     "mccMnc": 62203,
     "network": "Millicom",
@@ -5498,6 +5878,16 @@
     "network": "Bharti Airtel SA",
     "countryName": "Chad",
     "iso": 148
+  },
+  {
+    "countryCode": 566,
+    "isoCode2": "NG",
+    "mcc": 621,
+    "mnc": 99,
+    "mccMnc": 62199,
+    "network": "Starcomms",
+    "countryName": "Nigeria",
+    "iso": 566
   },
   {
     "countryCode": 566,
@@ -5596,6 +5986,16 @@
     "mnc": 20,
     "mccMnc": 62120,
     "network": "Bharti Airtel Limited",
+    "countryName": "Nigeria",
+    "iso": 566
+  },
+  {
+    "countryCode": 566,
+    "isoCode2": "NG",
+    "mcc": 621,
+    "mnc": 1,
+    "mccMnc": 62101,
+    "network": "Visafone",
     "countryName": "Nigeria",
     "iso": 566
   },
@@ -6173,6 +6573,16 @@
     "countryCode": 768,
     "isoCode2": "TG",
     "mcc": 615,
+    "mnc": 2,
+    "mccMnc": 61502,
+    "network": "Telecel/MOOV",
+    "countryName": "Togo",
+    "iso": 768
+  },
+  {
+    "countryCode": 768,
+    "isoCode2": "TG",
+    "mcc": 615,
     "mnc": 1,
     "mccMnc": 61501,
     "network": "Togo Telecom",
@@ -6678,6 +7088,26 @@
     "network": "Libyana",
     "countryName": "Libya",
     "iso": 434
+  },
+  {
+    "countryCode": 788,
+    "isoCode2": "TN",
+    "mcc": 605,
+    "mnc": 8,
+    "mccMnc": 60508,
+    "network": "Tunisie Telecom",
+    "countryName": "Tunisia",
+    "iso": 788
+  },
+  {
+    "countryCode": 788,
+    "isoCode2": "TN",
+    "mcc": 605,
+    "mnc": 6,
+    "mccMnc": 60506,
+    "network": "Tunisie Telecom",
+    "countryName": "Tunisia",
+    "iso": 788
   },
   {
     "countryCode": 788,
@@ -7343,6 +7773,16 @@
     "countryCode": 90,
     "isoCode2": "SB",
     "mcc": 540,
+    "mnc": 10,
+    "mccMnc": 54010,
+    "network": "BREEZE",
+    "countryName": "Solomon Islands",
+    "iso": 90
+  },
+  {
+    "countryCode": 90,
+    "isoCode2": "SB",
+    "mcc": 540,
     "mnc": 2,
     "mccMnc": 54002,
     "network": "BMobile (SI) Ltd",
@@ -7393,6 +7833,16 @@
     "countryCode": 598,
     "isoCode2": "PG",
     "mcc": 537,
+    "mnc": 4,
+    "mccMnc": 53704,
+    "network": "Digitec Communications Ltd.",
+    "countryName": "Papua New Guinea",
+    "iso": 598
+  },
+  {
+    "countryCode": 598,
+    "isoCode2": "PG",
+    "mcc": 537,
     "mnc": 3,
     "mccMnc": 53703,
     "network": "Digicel PNG",
@@ -7428,6 +7878,16 @@
     "network": "Digicel (Nauru) Corporation",
     "countryName": "Nauru",
     "iso": 520
+  },
+  {
+    "countryCode": 554,
+    "isoCode2": "NZ",
+    "mcc": 530,
+    "mnc": 28,
+    "mccMnc": 53028,
+    "network": "2degrees",
+    "countryName": "New Zealand",
+    "iso": 554
   },
   {
     "countryCode": 554,
@@ -9223,6 +9683,26 @@
     "countryCode": 458,
     "isoCode2": "MY",
     "mcc": 502,
+    "mnc": 198,
+    "mccMnc": 502198,
+    "network": "CelCom",
+    "countryName": "Malaysia",
+    "iso": 458
+  },
+  {
+    "countryCode": 458,
+    "isoCode2": "MY",
+    "mcc": 502,
+    "mnc": 195,
+    "mccMnc": 502195,
+    "network": "XOX Com Sdn Bhd",
+    "countryName": "Malaysia",
+    "iso": 458
+  },
+  {
+    "countryCode": 458,
+    "isoCode2": "MY",
+    "mcc": 502,
     "mnc": 157,
     "mccMnc": 502157,
     "network": "Telekomunikasi Indonesia International (M) Sdn Bhd",
@@ -9516,6 +9996,36 @@
     "mnc": 7,
     "mccMnc": 47007,
     "network": "Bharti Airtel Bangladesh Ltd.",
+    "countryName": "Bangladesh",
+    "iso": 50
+  },
+  {
+    "countryCode": 50,
+    "isoCode2": "BD",
+    "mcc": 470,
+    "mnc": 6,
+    "mccMnc": 47006,
+    "network": "Citycell",
+    "countryName": "Bangladesh",
+    "iso": 50
+  },
+  {
+    "countryCode": 50,
+    "isoCode2": "BD",
+    "mcc": 470,
+    "mnc": 6,
+    "mccMnc": 47006,
+    "network": "Citycell",
+    "countryName": "Bangladesh",
+    "iso": 50
+  },
+  {
+    "countryCode": 50,
+    "isoCode2": "BD",
+    "mcc": 470,
+    "mnc": 6,
+    "mccMnc": 47006,
+    "network": "Citycell",
     "countryName": "Bangladesh",
     "iso": 50
   },
@@ -9916,6 +10426,36 @@
     "mnc": 20,
     "mccMnc": 46020,
     "network": "China Tietong",
+    "countryName": "China",
+    "iso": 156
+  },
+  {
+    "countryCode": 156,
+    "isoCode2": "CN",
+    "mcc": 460,
+    "mnc": 13,
+    "mccMnc": 46013,
+    "network": "China Mobile",
+    "countryName": "China",
+    "iso": 156
+  },
+  {
+    "countryCode": 156,
+    "isoCode2": "CN",
+    "mcc": 460,
+    "mnc": 13,
+    "mccMnc": 46013,
+    "network": "China Mobile",
+    "countryName": "China",
+    "iso": 156
+  },
+  {
+    "countryCode": 156,
+    "isoCode2": "CN",
+    "mcc": 460,
+    "mnc": 13,
+    "mccMnc": 46013,
+    "network": "China Mobile",
     "countryName": "China",
     "iso": 156
   },
@@ -10723,6 +11263,16 @@
     "countryCode": 344,
     "isoCode2": "HK",
     "mcc": 454,
+    "mnc": 28,
+    "mccMnc": 45428,
+    "network": "China Mobile/Peoples",
+    "countryName": "Hong Kong",
+    "iso": 344
+  },
+  {
+    "countryCode": 344,
+    "isoCode2": "HK",
+    "mcc": 454,
     "mnc": 26,
     "mccMnc": 45426,
     "network": "Hong Kong Government",
@@ -11173,6 +11723,196 @@
     "countryCode": 392,
     "isoCode2": "JP",
     "mcc": 441,
+    "mnc": 99,
+    "mccMnc": 44199,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 441,
+    "mnc": 98,
+    "mccMnc": 44198,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 441,
+    "mnc": 94,
+    "mccMnc": 44194,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 441,
+    "mnc": 93,
+    "mccMnc": 44193,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 441,
+    "mnc": 92,
+    "mccMnc": 44192,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 441,
+    "mnc": 91,
+    "mccMnc": 44191,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 441,
+    "mnc": 90,
+    "mccMnc": 44190,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 441,
+    "mnc": 70,
+    "mccMnc": 44170,
+    "network": "KDDI",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 441,
+    "mnc": 65,
+    "mccMnc": 44165,
+    "network": "SoftBank",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 441,
+    "mnc": 64,
+    "mccMnc": 44164,
+    "network": "SoftBank",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 441,
+    "mnc": 63,
+    "mccMnc": 44163,
+    "network": "SoftBank",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 441,
+    "mnc": 62,
+    "mccMnc": 44162,
+    "network": "SoftBank",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 441,
+    "mnc": 61,
+    "mccMnc": 44161,
+    "network": "SoftBank",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 441,
+    "mnc": 45,
+    "mccMnc": 44145,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 441,
+    "mnc": 44,
+    "mccMnc": 44144,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 441,
+    "mnc": 43,
+    "mccMnc": 44143,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 441,
+    "mnc": 42,
+    "mccMnc": 44142,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 441,
+    "mnc": 41,
+    "mccMnc": 44141,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 441,
+    "mnc": 40,
+    "mccMnc": 44140,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 441,
     "mnc": 10,
     "mccMnc": 44110,
     "network": "UQ Communications Inc.",
@@ -11193,6 +11933,86 @@
     "countryCode": 392,
     "isoCode2": "JP",
     "mcc": 440,
+    "mnc": 99,
+    "mccMnc": 44099,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 98,
+    "mccMnc": 44098,
+    "network": "SoftBank",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 97,
+    "mccMnc": 44097,
+    "network": "SoftBank",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 96,
+    "mccMnc": 44096,
+    "network": "SoftBank",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 95,
+    "mccMnc": 44095,
+    "network": "SoftBank",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 94,
+    "mccMnc": 44094,
+    "network": "SoftBank",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 93,
+    "mccMnc": 44093,
+    "network": "SoftBank",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 92,
+    "mccMnc": 44092,
+    "network": "SoftBank",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
     "mnc": 91,
     "mccMnc": 44091,
     "network": "Tokyo Organising Committee of the Olympic and Paralympic Games",
@@ -11203,9 +12023,139 @@
     "countryCode": 392,
     "isoCode2": "JP",
     "mcc": 440,
+    "mnc": 90,
+    "mccMnc": 44090,
+    "network": "SoftBank",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 89,
+    "mccMnc": 44089,
+    "network": "KDDI",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 88,
+    "mccMnc": 44088,
+    "network": "KDDI",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 87,
+    "mccMnc": 44087,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 86,
+    "mccMnc": 44086,
+    "network": "KDDI",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 85,
+    "mccMnc": 44085,
+    "network": "KDDI",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 84,
+    "mccMnc": 44084,
+    "network": "KDDI",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 83,
+    "mccMnc": 44083,
+    "network": "KDDI",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 82,
+    "mccMnc": 44082,
+    "network": "KDDI",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 81,
+    "mccMnc": 44081,
+    "network": "KDDI",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 80,
+    "mccMnc": 44080,
+    "network": "KDDI",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 79,
+    "mccMnc": 44079,
+    "network": "KDDI",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
     "mnc": 78,
     "mccMnc": 44078,
     "network": "Okinawa Cellular Telephone",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 77,
+    "mccMnc": 44077,
+    "network": "KDDI",
     "countryName": "Japan",
     "iso": 392
   },
@@ -11283,6 +12233,136 @@
     "countryCode": 392,
     "isoCode2": "JP",
     "mcc": 440,
+    "mnc": 69,
+    "mccMnc": 44069,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 68,
+    "mccMnc": 44068,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 67,
+    "mccMnc": 44067,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 66,
+    "mccMnc": 44066,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 65,
+    "mccMnc": 44065,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 64,
+    "mccMnc": 44064,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 63,
+    "mccMnc": 44063,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 62,
+    "mccMnc": 44062,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 61,
+    "mccMnc": 44061,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 60,
+    "mccMnc": 44060,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 58,
+    "mccMnc": 44058,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 56,
+    "mccMnc": 44056,
+    "network": "KDDI",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 55,
+    "mccMnc": 44055,
+    "network": "KDDI",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
     "mnc": 54,
     "mccMnc": 44054,
     "network": "KDDI Corporation",
@@ -11333,6 +12413,286 @@
     "countryCode": 392,
     "isoCode2": "JP",
     "mcc": 440,
+    "mnc": 49,
+    "mccMnc": 44049,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 48,
+    "mccMnc": 44048,
+    "network": "SoftBank",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 47,
+    "mccMnc": 44047,
+    "network": "SoftBank",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 46,
+    "mccMnc": 44046,
+    "network": "SoftBank",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 45,
+    "mccMnc": 44045,
+    "network": "SoftBank",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 44,
+    "mccMnc": 44044,
+    "network": "SoftBank",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 43,
+    "mccMnc": 44043,
+    "network": "SoftBank",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 42,
+    "mccMnc": 44042,
+    "network": "SoftBank",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 41,
+    "mccMnc": 44041,
+    "network": "SoftBank",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 40,
+    "mccMnc": 44040,
+    "network": "SoftBank",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 39,
+    "mccMnc": 44039,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 38,
+    "mccMnc": 44038,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 37,
+    "mccMnc": 44037,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 36,
+    "mccMnc": 44036,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 35,
+    "mccMnc": 44035,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 34,
+    "mccMnc": 44034,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 33,
+    "mccMnc": 44033,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 32,
+    "mccMnc": 44032,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 31,
+    "mccMnc": 44031,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 30,
+    "mccMnc": 44030,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 29,
+    "mccMnc": 44029,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 28,
+    "mccMnc": 44028,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 27,
+    "mccMnc": 44027,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 26,
+    "mccMnc": 44026,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 25,
+    "mccMnc": 44025,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 24,
+    "mccMnc": 44024,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 23,
+    "mccMnc": 44023,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 22,
+    "mccMnc": 44022,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
     "mnc": 21,
     "mccMnc": 44021,
     "network": "SoftBank Corp.",
@@ -11346,6 +12706,76 @@
     "mnc": 20,
     "mccMnc": 44020,
     "network": "SoftBank Corp.",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 19,
+    "mccMnc": 44019,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 18,
+    "mccMnc": 44018,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 17,
+    "mccMnc": 44017,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 16,
+    "mccMnc": 44016,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 15,
+    "mccMnc": 44015,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 14,
+    "mccMnc": 44014,
+    "network": "NTT Docomo",
+    "countryName": "Japan",
+    "iso": 392
+  },
+  {
+    "countryCode": 392,
+    "isoCode2": "JP",
+    "mcc": 440,
+    "mnc": 13,
+    "mccMnc": 44013,
+    "network": "NTT Docomo",
     "countryName": "Japan",
     "iso": 392
   },
@@ -11920,6 +13350,26 @@
     "iso": 364
   },
   {
+    "countryCode": 784,
+    "isoCode2": "AE",
+    "mcc": 431,
+    "mnc": 2,
+    "mccMnc": 43102,
+    "network": "Etisalat",
+    "countryName": "United Arab Emirates",
+    "iso": 784
+  },
+  {
+    "countryCode": 784,
+    "isoCode2": "AE",
+    "mcc": 430,
+    "mnc": 2,
+    "mccMnc": 43002,
+    "network": "Etisalat",
+    "countryName": "United Arab Emirates",
+    "iso": 784
+  },
+  {
     "countryCode": 524,
     "isoCode2": "NP",
     "mcc": 429,
@@ -11996,6 +13446,26 @@
     "mnc": 88,
     "mccMnc": 42888,
     "network": "Unitel LLC",
+    "countryName": "Mongolia",
+    "iso": 496
+  },
+  {
+    "countryCode": 496,
+    "isoCode2": "MN",
+    "mcc": 428,
+    "mnc": 1,
+    "mccMnc": 42801,
+    "network": "Skytel LLC",
+    "countryName": "Mongolia",
+    "iso": 496
+  },
+  {
+    "countryCode": 496,
+    "isoCode2": "MN",
+    "mcc": 428,
+    "mnc": 0,
+    "mccMnc": 42800,
+    "network": "Skytel Co. Ltd",
     "countryName": "Mongolia",
     "iso": 496
   },
@@ -12088,6 +13558,16 @@
     "network": "Bahrain Telecommunications Company",
     "countryName": "Bahrain",
     "iso": 48
+  },
+  {
+    "countryCode": 376,
+    "isoCode2": "IL",
+    "mcc": 425,
+    "mnc": 77,
+    "mccMnc": 42577,
+    "network": "Hot Mobile",
+    "countryName": "Israel",
+    "iso": 376
   },
   {
     "countryCode": 376,
@@ -12383,6 +13863,16 @@
     "countryCode": 512,
     "isoCode2": "OM",
     "mcc": 422,
+    "mnc": 6,
+    "mccMnc": 42206,
+    "network": "Vodafone",
+    "countryName": "Oman",
+    "iso": 512
+  },
+  {
+    "countryCode": 512,
+    "isoCode2": "OM",
+    "mcc": 422,
     "mnc": 4,
     "mccMnc": 42204,
     "network": "Oman Telecommunications Company",
@@ -12456,6 +13946,16 @@
     "mnc": 21,
     "mccMnc": 42021,
     "network": "Saudi Railways GSM",
+    "countryName": "Saudi Arabia",
+    "iso": 682
+  },
+  {
+    "countryCode": 682,
+    "isoCode2": "SA",
+    "mcc": 420,
+    "mnc": 7,
+    "mccMnc": 42007,
+    "network": "Zain",
     "countryName": "Saudi Arabia",
     "iso": 682
   },
@@ -12546,6 +14046,26 @@
     "mnc": 92,
     "mccMnc": 41892,
     "network": "Omnnea Wireless",
+    "countryName": "Iraq",
+    "iso": 368
+  },
+  {
+    "countryCode": 368,
+    "isoCode2": "IQ",
+    "mcc": 418,
+    "mnc": 82,
+    "mccMnc": 41882,
+    "network": "Korek",
+    "countryName": "Iraq",
+    "iso": 368
+  },
+  {
+    "countryCode": 368,
+    "isoCode2": "IQ",
+    "mcc": 418,
+    "mnc": 66,
+    "mccMnc": 41866,
+    "network": "Fastlink",
     "countryName": "Iraq",
     "iso": 368
   },
@@ -12698,6 +14218,86 @@
     "network": "Jordan Mobile Telephone Services",
     "countryName": "Jordan",
     "iso": 400
+  },
+  {
+    "countryCode": 422,
+    "isoCode2": "LB",
+    "mcc": 415,
+    "mnc": 39,
+    "mccMnc": 41539,
+    "network": "MIC2/LibanCell/MTC",
+    "countryName": "Lebanon",
+    "iso": 422
+  },
+  {
+    "countryCode": 422,
+    "isoCode2": "LB",
+    "mcc": 415,
+    "mnc": 38,
+    "mccMnc": 41538,
+    "network": "MIC2/LibanCell/MTC",
+    "countryName": "Lebanon",
+    "iso": 422
+  },
+  {
+    "countryCode": 422,
+    "isoCode2": "LB",
+    "mcc": 415,
+    "mnc": 37,
+    "mccMnc": 41537,
+    "network": "MIC2/LibanCell/MTC",
+    "countryName": "Lebanon",
+    "iso": 422
+  },
+  {
+    "countryCode": 422,
+    "isoCode2": "LB",
+    "mcc": 415,
+    "mnc": 36,
+    "mccMnc": 41536,
+    "network": "MIC2/LibanCell/MTC",
+    "countryName": "Lebanon",
+    "iso": 422
+  },
+  {
+    "countryCode": 422,
+    "isoCode2": "LB",
+    "mcc": 415,
+    "mnc": 35,
+    "mccMnc": 41535,
+    "network": "Cellis",
+    "countryName": "Lebanon",
+    "iso": 422
+  },
+  {
+    "countryCode": 422,
+    "isoCode2": "LB",
+    "mcc": 415,
+    "mnc": 34,
+    "mccMnc": 41534,
+    "network": "FTML Cellis",
+    "countryName": "Lebanon",
+    "iso": 422
+  },
+  {
+    "countryCode": 422,
+    "isoCode2": "LB",
+    "mcc": 415,
+    "mnc": 33,
+    "mccMnc": 41533,
+    "network": "Cellis",
+    "countryName": "Lebanon",
+    "iso": 422
+  },
+  {
+    "countryCode": 422,
+    "isoCode2": "LB",
+    "mcc": 415,
+    "mnc": 32,
+    "mccMnc": 41532,
+    "network": "Cellis",
+    "countryName": "Lebanon",
+    "iso": 422
   },
   {
     "countryCode": 422,
@@ -13043,6 +14643,26 @@
     "countryCode": 4,
     "isoCode2": "AF",
     "mcc": 412,
+    "mnc": 30,
+    "mccMnc": 41230,
+    "network": "Etisalat",
+    "countryName": "Afghanistan",
+    "iso": 4
+  },
+  {
+    "countryCode": 4,
+    "isoCode2": "AF",
+    "mcc": 412,
+    "mnc": 30,
+    "mccMnc": 41230,
+    "network": "Etisalat",
+    "countryName": "Afghanistan",
+    "iso": 4
+  },
+  {
+    "countryCode": 4,
+    "isoCode2": "AF",
+    "mcc": 412,
     "mnc": 20,
     "mccMnc": 41220,
     "network": "Telecom Development Company Afghanistan Ltd.",
@@ -13056,6 +14676,26 @@
     "mnc": 20,
     "mccMnc": 41220,
     "network": "Telecom Development Company Afghanistan Ltd.",
+    "countryName": "Afghanistan",
+    "iso": 4
+  },
+  {
+    "countryCode": 4,
+    "isoCode2": "AF",
+    "mcc": 412,
+    "mnc": 3,
+    "mccMnc": 41203,
+    "network": "WaselTelecom (WT)",
+    "countryName": "Afghanistan",
+    "iso": 4
+  },
+  {
+    "countryCode": 4,
+    "isoCode2": "AF",
+    "mcc": 412,
+    "mnc": 3,
+    "mccMnc": 41203,
+    "network": "WaselTelecom (WT)",
     "countryName": "Afghanistan",
     "iso": 4
   },
@@ -13078,6 +14718,16 @@
     "network": "Afghan Wireless Communication Company",
     "countryName": "Afghanistan",
     "iso": 4
+  },
+  {
+    "countryCode": 586,
+    "isoCode2": "PK",
+    "mcc": 410,
+    "mnc": 11,
+    "mccMnc": 41011,
+    "network": "Ufone",
+    "countryName": "Pakistan",
+    "iso": 586
   },
   {
     "countryCode": 586,
@@ -13896,6 +15546,16 @@
     "mnc": 750,
     "mccMnc": 405750,
     "network": "Jammu & Kashmir",
+    "countryName": "India",
+    "iso": 356
+  },
+  {
+    "countryCode": 356,
+    "isoCode2": "IN",
+    "mcc": 405,
+    "mnc": 87,
+    "mccMnc": 40587,
+    "network": "Jio",
     "countryName": "India",
     "iso": 356
   },
@@ -15023,6 +16683,16 @@
     "countryCode": 356,
     "isoCode2": "IN",
     "mcc": 404,
+    "mnc": 33,
+    "mccMnc": 40433,
+    "network": "Airtel",
+    "countryName": "India",
+    "iso": 356
+  },
+  {
+    "countryCode": 356,
+    "isoCode2": "IN",
+    "mcc": 404,
     "mnc": 31,
     "mccMnc": 40431,
     "network": "Kolkata",
@@ -15296,6 +16966,16 @@
     "mnc": 77,
     "mccMnc": 40277,
     "network": "Tashi InfoComm Limited",
+    "countryName": "Bhutan",
+    "iso": 64
+  },
+  {
+    "countryCode": 64,
+    "isoCode2": "BT",
+    "mcc": 402,
+    "mnc": 17,
+    "mccMnc": 40217,
+    "network": "Bhutan Telecom Ltd (BTL)",
     "countryName": "Bhutan",
     "iso": 64
   },
@@ -15640,6 +17320,16 @@
     "iso": 796
   },
   {
+    "countryCode": 796,
+    "isoCode2": "TC",
+    "mcc": 376,
+    "mnc": 50,
+    "mccMnc": 376050,
+    "network": "Digicel",
+    "countryName": "Turks and Caicos Islands",
+    "iso": 796
+  },
+  {
     "countryCode": 780,
     "isoCode2": "TT",
     "mcc": 374,
@@ -15656,6 +17346,16 @@
     "mnc": 130,
     "mccMnc": 374130,
     "network": "Digicel (Trinidad & Tobago) Limited",
+    "countryName": "Trinidad and Tobago",
+    "iso": 780
+  },
+  {
+    "countryCode": 780,
+    "isoCode2": "TT",
+    "mcc": 374,
+    "mnc": 120,
+    "mccMnc": 374120,
+    "network": "TSTT",
     "countryName": "Trinidad and Tobago",
     "iso": 780
   },
@@ -15766,6 +17466,16 @@
     "mnc": 110,
     "mccMnc": 366110,
     "network": "Cable &  Wireless",
+    "countryName": "Dominica",
+    "iso": 212
+  },
+  {
+    "countryCode": 212,
+    "isoCode2": "DM",
+    "mcc": 366,
+    "mnc": 50,
+    "mccMnc": 366050,
+    "network": "Digicel",
     "countryName": "Dominica",
     "iso": 212
   },
@@ -15898,6 +17608,86 @@
     "network": "The Bahamas Telecommunications Company Ltd (BaTelCo)",
     "countryName": "Bahamas",
     "iso": 44
+  },
+  {
+    "countryCode": 44,
+    "isoCode2": "BS",
+    "mcc": 364,
+    "mnc": 30,
+    "mccMnc": 36430,
+    "network": "Bahamas Telco. Comp.",
+    "countryName": "Bahamas",
+    "iso": 44
+  },
+  {
+    "countryCode": 44,
+    "isoCode2": "BS",
+    "mcc": 364,
+    "mnc": 30,
+    "mccMnc": 36430,
+    "network": "Bahamas Telco. Comp.",
+    "countryName": "Bahamas",
+    "iso": 44
+  },
+  {
+    "countryCode": 44,
+    "isoCode2": "BS",
+    "mcc": 364,
+    "mnc": 30,
+    "mccMnc": 36430,
+    "network": "Bahamas Telco. Comp.",
+    "countryName": "Bahamas",
+    "iso": 44
+  },
+  {
+    "countryCode": 44,
+    "isoCode2": "BS",
+    "mcc": 364,
+    "mnc": 3,
+    "mccMnc": 36403,
+    "network": "Smart Communications",
+    "countryName": "Bahamas",
+    "iso": 44
+  },
+  {
+    "countryCode": 44,
+    "isoCode2": "BS",
+    "mcc": 364,
+    "mnc": 3,
+    "mccMnc": 36403,
+    "network": "Smart Communications",
+    "countryName": "Bahamas",
+    "iso": 44
+  },
+  {
+    "countryCode": 44,
+    "isoCode2": "BS",
+    "mcc": 364,
+    "mnc": 3,
+    "mccMnc": 36403,
+    "network": "Smart Communications",
+    "countryName": "Bahamas",
+    "iso": 44
+  },
+  {
+    "countryCode": 533,
+    "isoCode2": "AW",
+    "mcc": 363,
+    "mnc": 20,
+    "mccMnc": 36320,
+    "network": "Digicel",
+    "countryName": "Aruba",
+    "iso": 533
+  },
+  {
+    "countryCode": 533,
+    "isoCode2": "AW",
+    "mcc": 363,
+    "mnc": 20,
+    "mccMnc": 36320,
+    "network": "Digicel",
+    "countryName": "Aruba",
+    "iso": 533
   },
   {
     "countryCode": 533,
@@ -16033,6 +17823,16 @@
     "countryCode": 308,
     "isoCode2": "GD",
     "mcc": 352,
+    "mnc": 50,
+    "mccMnc": 352050,
+    "network": "Digicel",
+    "countryName": "Grenada",
+    "iso": 308
+  },
+  {
+    "countryCode": 308,
+    "isoCode2": "GD",
+    "mcc": 352,
     "mnc": 30,
     "mccMnc": 352030,
     "network": "Digicel Grenada Ltd.",
@@ -16043,6 +17843,36 @@
     "countryCode": 60,
     "isoCode2": "BM",
     "mcc": 350,
+    "mnc": 99,
+    "mccMnc": 35099,
+    "network": "CellOne Ltd",
+    "countryName": "Bermuda",
+    "iso": 60
+  },
+  {
+    "countryCode": 60,
+    "isoCode2": "BM",
+    "mcc": 350,
+    "mnc": 99,
+    "mccMnc": 35099,
+    "network": "CellOne Ltd",
+    "countryName": "Bermuda",
+    "iso": 60
+  },
+  {
+    "countryCode": 60,
+    "isoCode2": "BM",
+    "mcc": 350,
+    "mnc": 99,
+    "mccMnc": 35099,
+    "network": "CellOne Ltd",
+    "countryName": "Bermuda",
+    "iso": 60
+  },
+  {
+    "countryCode": 60,
+    "isoCode2": "BM",
+    "mcc": 350,
     "mnc": 15,
     "mccMnc": 35015,
     "network": "FKB Net Ltd.",
@@ -16096,6 +17926,36 @@
     "mnc": 11,
     "mccMnc": 35011,
     "network": "Deltronics",
+    "countryName": "Bermuda",
+    "iso": 60
+  },
+  {
+    "countryCode": 60,
+    "isoCode2": "BM",
+    "mcc": 350,
+    "mnc": 10,
+    "mccMnc": 35010,
+    "network": "Digicel",
+    "countryName": "Bermuda",
+    "iso": 60
+  },
+  {
+    "countryCode": 60,
+    "isoCode2": "BM",
+    "mcc": 350,
+    "mnc": 10,
+    "mccMnc": 35010,
+    "network": "Digicel",
+    "countryName": "Bermuda",
+    "iso": 60
+  },
+  {
+    "countryCode": 60,
+    "isoCode2": "BM",
+    "mcc": 350,
+    "mnc": 10,
+    "mccMnc": 35010,
+    "network": "Digicel",
     "countryName": "Bermuda",
     "iso": 60
   },
@@ -16383,6 +18243,26 @@
     "countryCode": 136,
     "isoCode2": "KY",
     "mcc": 346,
+    "mnc": 6,
+    "mccMnc": 346006,
+    "network": "Digicel",
+    "countryName": "Cayman Islands",
+    "iso": 136
+  },
+  {
+    "countryCode": 136,
+    "isoCode2": "KY",
+    "mcc": 346,
+    "mnc": 6,
+    "mccMnc": 346006,
+    "network": "Digicel",
+    "countryName": "Cayman Islands",
+    "iso": 136
+  },
+  {
+    "countryCode": 136,
+    "isoCode2": "KY",
+    "mcc": 346,
     "mnc": 1,
     "mccMnc": 346001,
     "network": "WestTel Ltd.",
@@ -16553,6 +18433,36 @@
     "countryCode": 52,
     "isoCode2": "BB",
     "mcc": 342,
+    "mnc": 810,
+    "mccMnc": 342810,
+    "network": "Cingular Wireless",
+    "countryName": "Barbados",
+    "iso": 52
+  },
+  {
+    "countryCode": 52,
+    "isoCode2": "BB",
+    "mcc": 342,
+    "mnc": 810,
+    "mccMnc": 342810,
+    "network": "Cingular Wireless",
+    "countryName": "Barbados",
+    "iso": 52
+  },
+  {
+    "countryCode": 52,
+    "isoCode2": "BB",
+    "mcc": 342,
+    "mnc": 810,
+    "mccMnc": 342810,
+    "network": "Cingular Wireless",
+    "countryName": "Barbados",
+    "iso": 52
+  },
+  {
+    "countryCode": 52,
+    "isoCode2": "BB",
+    "mcc": 342,
     "mnc": 800,
     "mccMnc": 342800,
     "network": "Ozone Wireless Inc.",
@@ -16636,6 +18546,36 @@
     "mnc": 600,
     "mccMnc": 342600,
     "network": "LIME (formerly known as Cable & Wireless)",
+    "countryName": "Barbados",
+    "iso": 52
+  },
+  {
+    "countryCode": 52,
+    "isoCode2": "BB",
+    "mcc": 342,
+    "mnc": 50,
+    "mccMnc": 342050,
+    "network": "Digicel",
+    "countryName": "Barbados",
+    "iso": 52
+  },
+  {
+    "countryCode": 52,
+    "isoCode2": "BB",
+    "mcc": 342,
+    "mnc": 50,
+    "mccMnc": 342050,
+    "network": "Digicel",
+    "countryName": "Barbados",
+    "iso": 52
+  },
+  {
+    "countryCode": 52,
+    "isoCode2": "BB",
+    "mcc": 342,
+    "mnc": 50,
+    "mccMnc": 342050,
+    "network": "Digicel",
     "countryName": "Barbados",
     "iso": 52
   },
@@ -16938,6 +18878,16 @@
     "network": "Reserved for Public Safety",
     "countryName": "United States",
     "iso": 840
+  },
+  {
+    "countryCode": 630,
+    "isoCode2": "PR",
+    "mcc": 313,
+    "mnc": 790,
+    "mccMnc": 313790,
+    "network": "Liberty Mobile P.R",
+    "countryName": "Puerto Rico",
+    "iso": 630
   },
   {
     "countryCode": 840,
@@ -19183,6 +21133,16 @@
     "countryCode": 840,
     "isoCode2": "US",
     "mcc": 311,
+    "mnc": 311,
+    "mccMnc": 311311,
+    "network": "Farmers",
+    "countryName": "United States",
+    "iso": 840
+  },
+  {
+    "countryCode": 840,
+    "isoCode2": "US",
+    "mcc": 311,
     "mnc": 310,
     "mccMnc": 311310,
     "network": "Leaco Rural Telephone Company Inc.",
@@ -20650,6 +22610,16 @@
     "iso": 840
   },
   {
+    "countryCode": 840,
+    "isoCode2": "US",
+    "mcc": 310,
+    "mnc": 60,
+    "mccMnc": 31060,
+    "network": "Consolidated Telcom",
+    "countryName": "United States",
+    "iso": 840
+  },
+  {
     "countryCode": 60,
     "isoCode2": "BM",
     "mcc": 310,
@@ -20713,9 +22683,29 @@
     "countryCode": 840,
     "isoCode2": "US",
     "mcc": 310,
+    "mnc": 46,
+    "mccMnc": 31046,
+    "network": "SIMMETRY",
+    "countryName": "United States",
+    "iso": 840
+  },
+  {
+    "countryCode": 840,
+    "isoCode2": "US",
+    "mcc": 310,
     "mnc": 40,
     "mccMnc": 310040,
     "network": "Matanuska Telephone Association, Inc.",
+    "countryName": "United States",
+    "iso": 840
+  },
+  {
+    "countryCode": 840,
+    "isoCode2": "US",
+    "mcc": 310,
+    "mnc": 38,
+    "mccMnc": 31038,
+    "network": "USA 3650 AT&T",
     "countryName": "United States",
     "iso": 840
   },
@@ -20743,6 +22733,16 @@
     "countryCode": 840,
     "isoCode2": "US",
     "mcc": 310,
+    "mnc": 34,
+    "mccMnc": 31034,
+    "network": "Nevada Wireless LLC",
+    "countryName": "United States",
+    "iso": 840
+  },
+  {
+    "countryCode": 840,
+    "isoCode2": "US",
+    "mcc": 310,
     "mnc": 33,
     "mccMnc": 310033,
     "network": "Guam Telephone Authority",
@@ -20756,6 +22756,16 @@
     "mnc": 32,
     "mccMnc": 310032,
     "network": "IT&E Overseas, Inc",
+    "countryName": "United States",
+    "iso": 840
+  },
+  {
+    "countryCode": 840,
+    "isoCode2": "US",
+    "mcc": 310,
+    "mnc": 31,
+    "mccMnc": 31031,
+    "network": "T-Mobile",
     "countryName": "United States",
     "iso": 840
   },
@@ -20843,6 +22853,16 @@
     "countryCode": 840,
     "isoCode2": "US",
     "mcc": 310,
+    "mnc": 11,
+    "mccMnc": 310011,
+    "network": "Northstar",
+    "countryName": "United States",
+    "iso": 840
+  },
+  {
+    "countryCode": 840,
+    "isoCode2": "US",
+    "mcc": 310,
     "mnc": 10,
     "mccMnc": 310010,
     "network": "Verizon Wireless",
@@ -20856,6 +22876,16 @@
     "mnc": 6,
     "mccMnc": 310006,
     "network": "Verizon Wireless",
+    "countryName": "United States",
+    "iso": 840
+  },
+  {
+    "countryCode": 840,
+    "isoCode2": "US",
+    "mcc": 310,
+    "mnc": 6,
+    "mccMnc": 31006,
+    "network": "Consolidated Telcom",
     "countryName": "United States",
     "iso": 840
   },
@@ -21713,6 +23743,36 @@
     "countryCode": 124,
     "isoCode2": "CA",
     "mcc": 302,
+    "mnc": 654,
+    "mccMnc": 302654,
+    "network": "SaskTel",
+    "countryName": "Canada",
+    "iso": 124
+  },
+  {
+    "countryCode": 124,
+    "isoCode2": "CA",
+    "mcc": 302,
+    "mnc": 654,
+    "mccMnc": 302654,
+    "network": "SaskTel",
+    "countryName": "Canada",
+    "iso": 124
+  },
+  {
+    "countryCode": 124,
+    "isoCode2": "CA",
+    "mcc": 302,
+    "mnc": 654,
+    "mccMnc": 302654,
+    "network": "SaskTel",
+    "countryName": "Canada",
+    "iso": 124
+  },
+  {
+    "countryCode": 124,
+    "isoCode2": "CA",
+    "mcc": 302,
     "mnc": 653,
     "mccMnc": 302653,
     "network": "Telus Mobility",
@@ -21766,6 +23826,36 @@
     "mnc": 652,
     "mccMnc": 302652,
     "network": "BC Tel Mobility (Telus)",
+    "countryName": "Canada",
+    "iso": 124
+  },
+  {
+    "countryCode": 124,
+    "isoCode2": "CA",
+    "mcc": 302,
+    "mnc": 651,
+    "mccMnc": 302651,
+    "network": "Bell Mobility",
+    "countryName": "Canada",
+    "iso": 124
+  },
+  {
+    "countryCode": 124,
+    "isoCode2": "CA",
+    "mcc": 302,
+    "mnc": 651,
+    "mccMnc": 302651,
+    "network": "Bell Mobility",
+    "countryName": "Canada",
+    "iso": 124
+  },
+  {
+    "countryCode": 124,
+    "isoCode2": "CA",
+    "mcc": 302,
+    "mnc": 651,
+    "mccMnc": 302651,
+    "network": "Bell Mobility",
     "countryName": "Canada",
     "iso": 124
   },
@@ -23093,6 +25183,16 @@
     "countryCode": 807,
     "isoCode2": "MK",
     "mcc": 294,
+    "mnc": 75,
+    "mccMnc": 29475,
+    "network": "A1",
+    "countryName": "Macedonia",
+    "iso": 807
+  },
+  {
+    "countryCode": 807,
+    "isoCode2": "MK",
+    "mcc": 294,
     "mnc": 11,
     "mccMnc": 29411,
     "network": "MOBIK TELEKOMUNIKACII DOOEL Skopje",
@@ -23253,11 +25353,31 @@
     "countryCode": 268,
     "isoCode2": "GE",
     "mcc": 289,
+    "mnc": 68,
+    "mccMnc": 28968,
+    "network": "A-Mobile",
+    "countryName": "Georgia",
+    "iso": 268
+  },
+  {
+    "countryCode": 268,
+    "isoCode2": "GE",
+    "mcc": 289,
     "mnc": 67,
     "mccMnc": 28967,
     "network": "Aquafon JSC",
     "countryName": "Georgia",
     "iso": 268
+  },
+  {
+    "countryCode": 234,
+    "isoCode2": "FO",
+    "mcc": 288,
+    "mnc": 10,
+    "mccMnc": 28810,
+    "network": "Føroya Tele",
+    "countryName": "Faroe Islands",
+    "iso": 234
   },
   {
     "countryCode": 234,
@@ -23446,6 +25566,36 @@
     "mnc": 7,
     "mccMnc": 28407,
     "network": "НАЦИОНАЛНА КОМПАНИЯ ЖЕЛЕЗОПЪТНА ИНФРАСТРУКТУРА",
+    "countryName": "Bulgaria",
+    "iso": 100
+  },
+  {
+    "countryCode": 100,
+    "isoCode2": "BG",
+    "mcc": 284,
+    "mnc": 6,
+    "mccMnc": 28406,
+    "network": "Vivacom",
+    "countryName": "Bulgaria",
+    "iso": 100
+  },
+  {
+    "countryCode": 100,
+    "isoCode2": "BG",
+    "mcc": 284,
+    "mnc": 6,
+    "mccMnc": 28406,
+    "network": "Vivacom",
+    "countryName": "Bulgaria",
+    "iso": 100
+  },
+  {
+    "countryCode": 100,
+    "isoCode2": "BG",
+    "mcc": 284,
+    "mnc": 6,
+    "mccMnc": 28406,
+    "network": "Vivacom",
     "countryName": "Bulgaria",
     "iso": 100
   },
@@ -24163,6 +26313,16 @@
     "countryCode": 352,
     "isoCode2": "IS",
     "mcc": 274,
+    "mnc": 9,
+    "mccMnc": 27409,
+    "network": "Amitelo",
+    "countryName": "Iceland",
+    "iso": 352
+  },
+  {
+    "countryCode": 352,
+    "isoCode2": "IS",
+    "mcc": 274,
     "mnc": 8,
     "mccMnc": 27408,
     "network": "Iceland Telecom",
@@ -24476,6 +26636,16 @@
     "mnc": 7,
     "mccMnc": 27007,
     "network": "Bouygues Telecom S.A.",
+    "countryName": "Luxembourg",
+    "iso": 442
+  },
+  {
+    "countryCode": 442,
+    "isoCode2": "LU",
+    "mcc": 270,
+    "mnc": 5,
+    "mccMnc": 27005,
+    "network": "LU online",
     "countryName": "Luxembourg",
     "iso": 442
   },
@@ -25583,6 +27753,16 @@
     "countryCode": 498,
     "isoCode2": "MD",
     "mcc": 259,
+    "mnc": 6,
+    "mccMnc": 25906,
+    "network": "Interdnestrcom",
+    "countryName": "Moldova",
+    "iso": 498
+  },
+  {
+    "countryCode": 498,
+    "isoCode2": "MD",
+    "mcc": 259,
     "mnc": 5,
     "mccMnc": 25905,
     "network": "Moldtelecom",
@@ -25816,6 +27996,46 @@
     "mnc": 99,
     "mccMnc": 25599,
     "network": "Phoenix",
+    "countryName": "Ukraine",
+    "iso": 804
+  },
+  {
+    "countryCode": 804,
+    "isoCode2": "UA",
+    "mcc": 255,
+    "mnc": 68,
+    "mccMnc": 25568,
+    "network": "KyivStar",
+    "countryName": "Ukraine",
+    "iso": 804
+  },
+  {
+    "countryCode": 804,
+    "isoCode2": "UA",
+    "mcc": 255,
+    "mnc": 67,
+    "mccMnc": 25567,
+    "network": "KyivStar",
+    "countryName": "Ukraine",
+    "iso": 804
+  },
+  {
+    "countryCode": 804,
+    "isoCode2": "UA",
+    "mcc": 255,
+    "mnc": 50,
+    "mccMnc": 25550,
+    "network": "Vodafone",
+    "countryName": "Ukraine",
+    "iso": 804
+  },
+  {
+    "countryCode": 804,
+    "isoCode2": "UA",
+    "mcc": 255,
+    "mnc": 39,
+    "mccMnc": 25539,
+    "network": "Golden Telecom",
     "countryName": "Ukraine",
     "iso": 804
   },
@@ -26776,6 +28996,16 @@
     "mnc": 91,
     "mccMnc": 24491,
     "network": "Telia Finland Oyj",
+    "countryName": "Finland",
+    "iso": 246
+  },
+  {
+    "countryCode": 246,
+    "isoCode2": "FI",
+    "mcc": 244,
+    "mnc": 82,
+    "mccMnc": 24482,
+    "network": "ID-Mobile",
     "countryName": "Finland",
     "iso": 246
   },
@@ -28433,6 +30663,46 @@
     "countryCode": 826,
     "isoCode2": "GB",
     "mcc": 234,
+    "mnc": 94,
+    "mccMnc": 23494,
+    "network": "Three",
+    "countryName": "United Kingdom",
+    "iso": 826
+  },
+  {
+    "countryCode": 826,
+    "isoCode2": "GB",
+    "mcc": 234,
+    "mnc": 92,
+    "mccMnc": 23492,
+    "network": "Cable and Wireless",
+    "countryName": "United Kingdom",
+    "iso": 826
+  },
+  {
+    "countryCode": 826,
+    "isoCode2": "GB",
+    "mcc": 234,
+    "mnc": 91,
+    "mccMnc": 23491,
+    "network": "Vodafone",
+    "countryName": "United Kingdom",
+    "iso": 826
+  },
+  {
+    "countryCode": 826,
+    "isoCode2": "GB",
+    "mcc": 234,
+    "mnc": 89,
+    "mccMnc": 23489,
+    "network": "Vodafone",
+    "countryName": "United Kingdom",
+    "iso": 826
+  },
+  {
+    "countryCode": 826,
+    "isoCode2": "GB",
+    "mcc": 234,
     "mnc": 86,
     "mccMnc": 23486,
     "network": "EE",
@@ -28453,9 +30723,29 @@
     "countryCode": 826,
     "isoCode2": "GB",
     "mcc": 234,
+    "mnc": 77,
+    "mccMnc": 23477,
+    "network": "BT Group",
+    "countryName": "United Kingdom",
+    "iso": 826
+  },
+  {
+    "countryCode": 826,
+    "isoCode2": "GB",
+    "mcc": 234,
     "mnc": 76,
     "mccMnc": 23476,
     "network": "BT Group",
+    "countryName": "United Kingdom",
+    "iso": 826
+  },
+  {
+    "countryCode": 826,
+    "isoCode2": "GB",
+    "mcc": 234,
+    "mnc": 75,
+    "mccMnc": 23475,
+    "network": "Inquam Telecom Ltd",
     "countryName": "United Kingdom",
     "iso": 826
   },
@@ -29553,6 +31843,16 @@
     "countryCode": 703,
     "isoCode2": "SK",
     "mcc": 231,
+    "mnc": 15,
+    "mccMnc": 23115,
+    "network": "Orange",
+    "countryName": "Slovakia",
+    "iso": 703
+  },
+  {
+    "countryCode": 703,
+    "isoCode2": "SK",
+    "mcc": 231,
     "mnc": 10,
     "mccMnc": 23110,
     "network": "HMZ RÁDIOKOMUNIKÁCIE, spol. s r.o.",
@@ -30253,6 +32553,16 @@
     "countryCode": 380,
     "isoCode2": "IT",
     "mcc": 222,
+    "mnc": 44,
+    "mccMnc": 22244,
+    "network": "Wind Tre",
+    "countryName": "Italy",
+    "iso": 380
+  },
+  {
+    "countryCode": 380,
+    "isoCode2": "IT",
+    "mcc": 222,
     "mnc": 43,
     "mccMnc": 22243,
     "network": "Telecom Italia S.p.A.",
@@ -30436,6 +32746,16 @@
     "mnc": 6,
     "mccMnc": 22106,
     "network": "Dardaphone.Net LLC",
+    "countryName": "Kosovo",
+    "iso": 0
+  },
+  {
+    "countryCode": 0,
+    "isoCode2": "XK",
+    "mcc": 221,
+    "mnc": 3,
+    "mccMnc": 22103,
+    "network": "MTS DOO",
     "countryName": "Kosovo",
     "iso": 0
   },
@@ -31250,6 +33570,16 @@
     "iso": 492
   },
   {
+    "countryCode": 492,
+    "isoCode2": "MC",
+    "mcc": 212,
+    "mnc": 1,
+    "mccMnc": 21201,
+    "network": "Monaco Telecom",
+    "countryName": "Monaco",
+    "iso": 492
+  },
+  {
     "countryCode": 250,
     "isoCode2": "FR",
     "mcc": 208,
@@ -31740,6 +34070,16 @@
     "iso": 250
   },
   {
+    "countryCode": 250,
+    "isoCode2": "FR",
+    "mcc": 208,
+    "mnc": 0,
+    "mccMnc": 20800,
+    "network": "Tel/Tel",
+    "countryName": "France",
+    "iso": 250
+  },
+  {
     "countryCode": 56,
     "isoCode2": "BE",
     "mcc": 206,
@@ -32013,6 +34353,36 @@
     "countryCode": 56,
     "isoCode2": "BE",
     "mcc": 206,
+    "mnc": 12,
+    "mccMnc": 20612,
+    "network": "DIGI",
+    "countryName": "Belgium",
+    "iso": 56
+  },
+  {
+    "countryCode": 56,
+    "isoCode2": "BE",
+    "mcc": 206,
+    "mnc": 12,
+    "mccMnc": 20612,
+    "network": "DIGI",
+    "countryName": "Belgium",
+    "iso": 56
+  },
+  {
+    "countryCode": 56,
+    "isoCode2": "BE",
+    "mcc": 206,
+    "mnc": 12,
+    "mccMnc": 20612,
+    "network": "DIGI",
+    "countryName": "Belgium",
+    "iso": 56
+  },
+  {
+    "countryCode": 56,
+    "isoCode2": "BE",
+    "mcc": 206,
     "mnc": 10,
     "mccMnc": 20610,
     "network": "Orange S.A.",
@@ -32223,6 +34593,36 @@
     "countryCode": 56,
     "isoCode2": "BE",
     "mcc": 206,
+    "mnc": 4,
+    "mccMnc": 20604,
+    "network": "Proximus",
+    "countryName": "Belgium",
+    "iso": 56
+  },
+  {
+    "countryCode": 56,
+    "isoCode2": "BE",
+    "mcc": 206,
+    "mnc": 4,
+    "mccMnc": 20604,
+    "network": "Proximus",
+    "countryName": "Belgium",
+    "iso": 56
+  },
+  {
+    "countryCode": 56,
+    "isoCode2": "BE",
+    "mcc": 206,
+    "mnc": 4,
+    "mccMnc": 20604,
+    "network": "Proximus",
+    "countryName": "Belgium",
+    "iso": 56
+  },
+  {
+    "countryCode": 56,
+    "isoCode2": "BE",
+    "mcc": 206,
     "mnc": 2,
     "mccMnc": 20602,
     "network": "Infrabel",
@@ -32338,6 +34738,16 @@
     "network": "Belgacom Mobile",
     "countryName": "Belgium",
     "iso": 56
+  },
+  {
+    "countryCode": 528,
+    "isoCode2": "NL",
+    "mcc": 204,
+    "mnc": 98,
+    "mccMnc": 20498,
+    "network": "Odido",
+    "countryName": "Netherlands",
+    "iso": 528
   },
   {
     "countryCode": 528,

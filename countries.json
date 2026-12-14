@@ -25,7 +25,7 @@
     "languages": "",
     "phoneCode": "244",
     "languageCode": "pt-AO",
-    "timeZone": "Africa/Lagos"
+    "timeZone": "Africa/Luanda"
   },
   {
     "gdp": 8359000000,
@@ -53,7 +53,7 @@
     "languages": "",
     "phoneCode": "267",
     "languageCode": "en-BW,tn-BW",
-    "timeZone": "Africa/Maputo"
+    "timeZone": "Africa/Gaborone"
   },
   {
     "gdp": 12130000000,
@@ -95,7 +95,7 @@
     "languages": "",
     "phoneCode": "237",
     "languageCode": "en-CM,fr-CM",
-    "timeZone": "Africa/Lagos"
+    "timeZone": "Africa/Douala"
   },
   {
     "gdp": 1955000000,
@@ -123,7 +123,7 @@
     "languages": "",
     "phoneCode": "236",
     "languageCode": "fr-CF,sg,ln,kg",
-    "timeZone": "Africa/Lagos"
+    "timeZone": "Africa/Bangui"
   },
   {
     "gdp": 13590000000,
@@ -165,7 +165,7 @@
     "languages": "",
     "phoneCode": "243",
     "languageCode": "fr-CD,ln,kg",
-    "timeZone": "Africa/Lagos"
+    "timeZone": "Africa/Kinshasa"
   },
   {
     "gdp": 1459000000,
@@ -207,7 +207,7 @@
     "languages": "",
     "phoneCode": "240",
     "languageCode": "es-GQ,fr",
-    "timeZone": "Africa/Lagos"
+    "timeZone": "Africa/Malabo"
   },
   {
     "gdp": 3438000000,
@@ -249,7 +249,7 @@
     "languages": "",
     "phoneCode": "241",
     "languageCode": "fr-GA",
-    "timeZone": "Africa/Lagos"
+    "timeZone": "Africa/Libreville"
   },
   {
     "gdp": 896000000,
@@ -263,7 +263,7 @@
     "languages": "",
     "phoneCode": "220",
     "languageCode": "en-GM,mnk,wof,wo,ff",
-    "timeZone": "Africa/Abidjan"
+    "timeZone": "Africa/Banjul"
   },
   {
     "gdp": 45550000000,
@@ -291,7 +291,7 @@
     "languages": "",
     "phoneCode": "224",
     "languageCode": "fr-GN",
-    "timeZone": "Africa/Abidjan"
+    "timeZone": "Africa/Conakry"
   },
   {
     "gdp": 880000000,
@@ -347,7 +347,7 @@
     "languages": "",
     "phoneCode": "266",
     "languageCode": "en-LS,st,zu,xh",
-    "timeZone": "Africa/Johannesburg"
+    "timeZone": "Africa/Maseru"
   },
   {
     "gdp": 1977000000,
@@ -403,7 +403,7 @@
     "languages": "",
     "phoneCode": "265",
     "languageCode": "ny,yao,tum,swk",
-    "timeZone": "Africa/Maputo"
+    "timeZone": "Africa/Blantyre"
   },
   {
     "gdp": 11370000000,
@@ -417,7 +417,7 @@
     "languages": "",
     "phoneCode": "223",
     "languageCode": "fr-ML,bm",
-    "timeZone": "Africa/Abidjan"
+    "timeZone": "Africa/Bamako"
   },
   {
     "gdp": 4183000000,
@@ -431,7 +431,7 @@
     "languages": "",
     "phoneCode": "222",
     "languageCode": "ar-MR,fuc,snk,fr,mey,wo",
-    "timeZone": "Africa/Abidjan"
+    "timeZone": "Africa/Nouakchott"
   },
   {
     "gdp": 11900000000,
@@ -515,7 +515,7 @@
     "languages": "",
     "phoneCode": "227",
     "languageCode": "fr-NE,ha,kr,dje",
-    "timeZone": "Africa/Lagos"
+    "timeZone": "Africa/Niamey"
   },
   {
     "gdp": 502000000000,
@@ -543,7 +543,7 @@
     "languages": "",
     "phoneCode": "242",
     "languageCode": "fr-CG,kg,ln-CG",
-    "timeZone": "Africa/Lagos"
+    "timeZone": "Africa/Brazzaville"
   },
   {
     "gdp": null,
@@ -571,7 +571,7 @@
     "languages": "",
     "phoneCode": "250",
     "languageCode": "rw,en-RW,fr-RW,sw",
-    "timeZone": "Africa/Maputo"
+    "timeZone": "Africa/Kigali"
   },
   {
     "gdp": null,
@@ -585,7 +585,7 @@
     "languages": "",
     "phoneCode": "290",
     "languageCode": "en-SH",
-    "timeZone": "Africa/Abidjan"
+    "timeZone": "Atlantic/St_Helena"
   },
   {
     "gdp": 311000000,
@@ -599,7 +599,7 @@
     "languages": "",
     "phoneCode": "239",
     "languageCode": "pt-ST",
-    "timeZone": "Africa/Abidjan"
+    "timeZone": "Africa/Sao_Tome"
   },
   {
     "gdp": 15360000000,
@@ -613,7 +613,7 @@
     "languages": "",
     "phoneCode": "221",
     "languageCode": "fr-SN,wo,fuc,mnk",
-    "timeZone": "Africa/Abidjan"
+    "timeZone": "Africa/Dakar"
   },
   {
     "gdp": 1271000000,
@@ -641,7 +641,7 @@
     "languages": "",
     "phoneCode": "232",
     "languageCode": "en-SL,men,tem",
-    "timeZone": "Africa/Abidjan"
+    "timeZone": "Africa/Freetown"
   },
   {
     "gdp": 2372000000,
@@ -683,7 +683,7 @@
     "languages": "",
     "phoneCode": "211",
     "languageCode": "en",
-    "timeZone": "Africa/Khartoum"
+    "timeZone": "Africa/Juba"
   },
   {
     "gdp": 52500000000,
@@ -711,7 +711,7 @@
     "languages": "",
     "phoneCode": "268",
     "languageCode": "en-SZ,ss-SZ",
-    "timeZone": "Africa/Johannesburg"
+    "timeZone": "Africa/Mbabane"
   },
   {
     "gdp": 31940000000,
@@ -739,7 +739,7 @@
     "languages": "",
     "phoneCode": "228",
     "languageCode": "fr-TG,ee,hna,kbp,dag,ha",
-    "timeZone": "Africa/Abidjan"
+    "timeZone": "Africa/Lome"
   },
   {
     "gdp": 48380000000,
@@ -795,7 +795,7 @@
     "languages": "",
     "phoneCode": "260",
     "languageCode": "en-ZM,bem,loz,lun,lue,ny,toi",
-    "timeZone": "Africa/Maputo"
+    "timeZone": "Africa/Lusaka"
   },
   {
     "gdp": 10480000000,
@@ -809,7 +809,7 @@
     "languages": "",
     "phoneCode": "263",
     "languageCode": "en-ZW,sn,nr,nd",
-    "timeZone": "Africa/Maputo"
+    "timeZone": "Africa/Harare"
   },
   {
     "gdp": null,
@@ -1257,7 +1257,7 @@
     "languages": "",
     "phoneCode": "95",
     "languageCode": "my",
-    "timeZone": "Asia/Rangoon"
+    "timeZone": "Asia/Yangon"
   },
   {
     "gdp": 19340000000,
@@ -1817,7 +1817,7 @@
     "languages": "",
     "phoneCode": "44-1481",
     "languageCode": "en,fr",
-    "timeZone": "Europe/London"
+    "timeZone": "Europe/Guernsey"
   },
   {
     "gdp": 130600000000,
@@ -1873,7 +1873,7 @@
     "languages": "",
     "phoneCode": "44-1624",
     "languageCode": "en,gv",
-    "timeZone": "Europe/London"
+    "timeZone": "Europe/Isle_of_Man"
   },
   {
     "gdp": 2068000000000,
@@ -1901,7 +1901,7 @@
     "languages": "",
     "phoneCode": "44-1534",
     "languageCode": "en,pt",
-    "timeZone": "Europe/London"
+    "timeZone": "Europe/Jersey"
   },
   {
     "gdp": 7150000000,
@@ -1915,7 +1915,7 @@
     "languages": "",
     "phoneCode": "383",
     "languageCode": "sq,sr",
-    "timeZone": "Europe/Belgrade"
+    "timeZone": "Europe/Podgorica"
   },
   {
     "gdp": 30380000000,
@@ -1943,7 +1943,7 @@
     "languages": "",
     "phoneCode": "423",
     "languageCode": "de-LI",
-    "timeZone": "Europe/Zurich"
+    "timeZone": "Europe/Vaduz"
   },
   {
     "gdp": 46710000000,
@@ -1985,7 +1985,7 @@
     "languages": "",
     "phoneCode": "389",
     "languageCode": "mk,sq,tr,rmm,sr",
-    "timeZone": "Europe/Belgrade"
+    "timeZone": "Europe/Skopje"
   },
   {
     "gdp": 9541000000,
@@ -2041,7 +2041,7 @@
     "languages": "",
     "phoneCode": "382",
     "languageCode": "sr,hu,bs,sq,hr,rom",
-    "timeZone": "Europe/Belgrade"
+    "timeZone": "Europe/Podgorica"
   },
   {
     "gdp": 722300000000,
@@ -2139,7 +2139,7 @@
     "languages": "",
     "phoneCode": "378",
     "languageCode": "it-SM",
-    "timeZone": "Europe/Rome"
+    "timeZone": "Europe/San_Marino"
   },
   {
     "gdp": 43680000000,
@@ -2167,7 +2167,7 @@
     "languages": "",
     "phoneCode": "421",
     "languageCode": "sk,hu",
-    "timeZone": "Europe/Prague"
+    "timeZone": "Europe/Bratislava"
   },
   {
     "gdp": 46820000000,
@@ -2181,7 +2181,7 @@
     "languages": "",
     "phoneCode": "386",
     "languageCode": "sl,sh",
-    "timeZone": "Europe/Belgrade"
+    "timeZone": "Europe/Ljubljana"
   },
   {
     "gdp": 1356000000000,
@@ -2209,7 +2209,7 @@
     "languages": "",
     "phoneCode": "47",
     "languageCode": "no,ru",
-    "timeZone": "Europe/Oslo"
+    "timeZone": "Arctic/Longyearbyen"
   },
   {
     "gdp": 552000000000,
@@ -2251,7 +2251,7 @@
     "languages": "",
     "phoneCode": "380",
     "languageCode": "uk,ru-UA,rom,pl,hu",
-    "timeZone": "Europe/Kiev"
+    "timeZone": "Europe/Kyiv"
   },
   {
     "gdp": 2490000000000,
@@ -2279,7 +2279,7 @@
     "languages": "",
     "phoneCode": "379",
     "languageCode": "la,it,fr",
-    "timeZone": "Europe/Rome"
+    "timeZone": "Europe/Vatican"
   },
   {
     "gdp": 175400000,
@@ -2475,7 +2475,7 @@
     "languages": "",
     "phoneCode": "1-767",
     "languageCode": "en-DM",
-    "timeZone": "America/Port_of_Spain"
+    "timeZone": "America/Dominica"
   },
   {
     "gdp": 59270000000,
@@ -2517,7 +2517,7 @@
     "languages": "",
     "phoneCode": "299",
     "languageCode": "kl,da-GL,en",
-    "timeZone": "America/Godthab"
+    "timeZone": "America/Nuuk"
   },
   {
     "gdp": 811000000,
@@ -2531,7 +2531,7 @@
     "languages": "",
     "phoneCode": "1-473",
     "languageCode": "en-GD",
-    "timeZone": "America/Port_of_Spain"
+    "timeZone": "America/Grenada"
   },
   {
     "gdp": 53900000000,
@@ -2615,7 +2615,7 @@
     "languages": "",
     "phoneCode": "1-664",
     "languageCode": "en-MS",
-    "timeZone": "America/Port_of_Spain"
+    "timeZone": "America/Montserrat"
   },
   {
     "gdp": null,
@@ -2685,7 +2685,7 @@
     "languages": "",
     "phoneCode": "590",
     "languageCode": "fr",
-    "timeZone": "America/Port_of_Spain"
+    "timeZone": "America/St_Barthelemy"
   },
   {
     "gdp": 767000000,
@@ -2699,7 +2699,7 @@
     "languages": "",
     "phoneCode": "1-869",
     "languageCode": "en-KN",
-    "timeZone": "America/Port_of_Spain"
+    "timeZone": "America/St_Kitts"
   },
   {
     "gdp": 1377000000,
@@ -2713,7 +2713,7 @@
     "languages": "",
     "phoneCode": "1-758",
     "languageCode": "en-LC",
-    "timeZone": "America/Port_of_Spain"
+    "timeZone": "America/St_Lucia"
   },
   {
     "gdp": 561500000,
@@ -2727,7 +2727,7 @@
     "languages": "",
     "phoneCode": "590",
     "languageCode": "fr",
-    "timeZone": "America/Port_of_Spain"
+    "timeZone": "America/Marigot"
   },
   {
     "gdp": 215300000,
@@ -2755,7 +2755,7 @@
     "languages": "",
     "phoneCode": "1-784",
     "languageCode": "en-VC,fr",
-    "timeZone": "America/Port_of_Spain"
+    "timeZone": "America/St_Vincent"
   },
   {
     "gdp": 794700000,
@@ -2769,7 +2769,7 @@
     "languages": "",
     "phoneCode": "1-721",
     "languageCode": "nl,en",
-    "timeZone": "America/Curacao"
+    "timeZone": "America/Lower_Princes"
   },
   {
     "gdp": 27130000000,
@@ -2811,7 +2811,7 @@
     "languages": "",
     "phoneCode": "1-340",
     "languageCode": "en-VI",
-    "timeZone": "America/Port_of_Spain"
+    "timeZone": "America/St_Thomas"
   },
   {
     "gdp": 16720000000000,

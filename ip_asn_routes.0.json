@@ -2200065,6 +2200065,17 @@
       "countryCode": 643,
       "maintainer": "",
       "lastSeenOn": "2026-12-14T13:05:07.92Z"
+    },
+    {
+      "asn": 0,
+      "owner": "",
+      "ipVersion": 6,
+      "ipStart": "2a0b:4d07:e02::",
+      "ipEnd": "2a0b:4d3f:ffff:ffff:ffff:ffff:ffff:ffff",
+      "totalIps": 56,
+      "countryCode": null,
+      "maintainer": "",
+      "lastSeenOn": "2026-12-14T12:34:28.103Z"
     }
   ],
   "index": 0

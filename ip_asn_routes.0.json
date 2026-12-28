@@ -2200043,39 +2200043,6 @@
       "countryCode": 703,
       "maintainer": "",
       "lastSeenOn": "2026-12-14T13:05:07.928Z"
-    },
-    {
-      "asn": 199201,
-      "owner": "",
-      "ipVersion": 4,
-      "ipStart": "91.201.44.0",
-      "ipEnd": "91.201.47.255",
-      "totalIps": 1023,
-      "countryCode": 616,
-      "maintainer": "",
-      "lastSeenOn": "2026-12-14T13:05:07.969Z"
-    },
-    {
-      "asn": 210079,
-      "owner": "",
-      "ipVersion": 4,
-      "ipStart": "91.201.40.0",
-      "ipEnd": "91.201.43.255",
-      "totalIps": 1023,
-      "countryCode": 643,
-      "maintainer": "",
-      "lastSeenOn": "2026-12-14T13:05:07.92Z"
-    },
-    {
-      "asn": 0,
-      "owner": "",
-      "ipVersion": 6,
-      "ipStart": "2a0b:4d07:e02::",
-      "ipEnd": "2a0b:4d3f:ffff:ffff:ffff:ffff:ffff:ffff",
-      "totalIps": 56,
-      "countryCode": null,
-      "maintainer": "",
-      "lastSeenOn": "2026-12-14T12:34:28.103Z"
     }
   ],
   "index": 0

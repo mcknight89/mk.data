@@ -1,6 +1,72 @@
 {
   "data": [
     {
+      "asn": 8881,
+      "owner": "VT-DYNAMICPOOL West",
+      "ipVersion": 4,
+      "ipStart": "92.117.0.1",
+      "ipEnd": "92.117.31.254",
+      "totalIps": 8190,
+      "countryCode": 276,
+      "maintainer": "VT-MNT",
+      "lastSeenOn": "2026-12-15T01:52:53.834Z"
+    },
+    {
+      "asn": 8881,
+      "owner": "",
+      "ipVersion": 4,
+      "ipStart": "89.187.24.1",
+      "ipEnd": "89.187.24.254",
+      "totalIps": 254,
+      "countryCode": 276,
+      "maintainer": "netutils-mnt",
+      "lastSeenOn": "2026-12-15T01:52:53.283Z"
+    },
+    {
+      "asn": 4637,
+      "owner": "ASN-TELSTRA-GLOBAL Telstra Global",
+      "ipVersion": 4,
+      "ipStart": "146.101.126.0",
+      "ipEnd": "146.101.127.255",
+      "totalIps": 511,
+      "countryCode": 344,
+      "maintainer": "",
+      "lastSeenOn": "2025-07-01T00:32:35.382Z"
+    },
+    {
+      "asn": 8881,
+      "owner": "Versatel CDN",
+      "ipVersion": 4,
+      "ipStart": "213.138.35.1",
+      "ipEnd": "213.138.35.254",
+      "totalIps": 254,
+      "countryCode": 276,
+      "maintainer": "VT-MNT",
+      "lastSeenOn": "2026-12-15T01:52:53.262Z"
+    },
+    {
+      "asn": 31103,
+      "owner": "",
+      "ipVersion": 4,
+      "ipStart": "95.169.185.1",
+      "ipEnd": "95.169.185.254",
+      "totalIps": 254,
+      "countryCode": 276,
+      "maintainer": "KEYWEB-MNT",
+      "lastSeenOn": "2026-12-15T02:01:59.013Z"
+    },
+    {
+      "asn": 8881,
+      "owner": "VT-DYNAMICPOOL West",
+      "ipVersion": 4,
+      "ipStart": "92.117.128.1",
+      "ipEnd": "92.117.159.254",
+      "totalIps": 8190,
+      "countryCode": 276,
+      "maintainer": "VT-MNT",
+      "lastSeenOn": "2026-12-15T01:52:53.845Z"
+    },
+    {
       "asn": 1290,
       "owner": "TELSTRAEUROPELTD-BACKBONE Telstra Europe Ltd",
       "ipVersion": 4,
@@ -60432,7 +60498,7 @@
       "totalIps": 254,
       "countryCode": 840,
       "maintainer": "KGIX-MNT",
-      "lastSeenOn": "2026-12-21T00:27:37.98Z"
+      "lastSeenOn": "2026-12-28T00:00:51.272Z"
     },
     {
       "asn": 44066,
@@ -60454,7 +60520,7 @@
       "totalIps": 254,
       "countryCode": 840,
       "maintainer": "KGIX-MNT",
-      "lastSeenOn": "2026-12-21T00:27:37.965Z"
+      "lastSeenOn": "2026-12-28T00:00:51.241Z"
     },
     {
       "asn": 6461,
@@ -60465,7 +60531,7 @@
       "totalIps": 254,
       "countryCode": 840,
       "maintainer": "KGIX-MNT",
-      "lastSeenOn": "2026-12-21T00:27:37.692Z"
+      "lastSeenOn": "2026-12-28T00:00:50.501Z"
     },
     {
       "asn": 6461,
@@ -60476,7 +60542,7 @@
       "totalIps": 254,
       "countryCode": 840,
       "maintainer": "KGIX-MNT",
-      "lastSeenOn": "2026-12-21T00:27:37.699Z"
+      "lastSeenOn": "2026-12-28T00:00:50.544Z"
     },
     {
       "asn": 44066,
@@ -68517,7 +68583,7 @@
       "totalIps": 254,
       "countryCode": 528,
       "maintainer": "netutils-mnt",
-      "lastSeenOn": "2026-12-21T00:04:54.718Z"
+      "lastSeenOn": "2026-12-28T00:00:40.233Z"
     },
     {
       "asn": 12389,
@@ -138125,7 +138191,7 @@
       "totalIps": 2046,
       "countryCode": 840,
       "maintainer": "RAKUTEN-MNT",
-      "lastSeenOn": "2026-12-21T00:16:10.877Z"
+      "lastSeenOn": "2026-12-28T00:00:45.21Z"
     },
     {
       "asn": 34984,
@@ -178649,7 +178715,7 @@
       "totalIps": 254,
       "countryCode": 840,
       "maintainer": "us-fxcapital-1-mnt",
-      "lastSeenOn": "2026-12-21T00:31:47.568Z"
+      "lastSeenOn": "2026-12-28T00:00:45.596Z"
     },
     {
       "asn": 174,
@@ -189033,7 +189099,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "interlir-mnt",
-      "lastSeenOn": "2026-12-21T00:28:18.975Z"
+      "lastSeenOn": "2026-12-28T00:00:55.026Z"
     },
     {
       "asn": 216050,
@@ -189044,7 +189110,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "netutils-mnt",
-      "lastSeenOn": "2026-12-21T00:28:19.084Z"
+      "lastSeenOn": "2026-12-28T00:00:55.085Z"
     },
     {
       "asn": 9009,
@@ -189066,7 +189132,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "netutils-mnt",
-      "lastSeenOn": "2026-12-21T00:28:19.214Z"
+      "lastSeenOn": "2026-12-28T00:00:55.215Z"
     },
     {
       "asn": 216050,
@@ -189077,7 +189143,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "netutils-mnt",
-      "lastSeenOn": "2026-12-21T00:28:19.134Z"
+      "lastSeenOn": "2026-12-28T00:00:55.098Z"
     },
     {
       "asn": 216050,
@@ -189088,7 +189154,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "netutils-mnt",
-      "lastSeenOn": "2026-12-21T00:28:19.18Z"
+      "lastSeenOn": "2026-12-28T00:00:55.1Z"
     },
     {
       "asn": 216050,
@@ -189099,7 +189165,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "netutils-mnt",
-      "lastSeenOn": "2026-12-21T00:28:19.257Z"
+      "lastSeenOn": "2026-12-28T00:00:55.209Z"
     },
     {
       "asn": 216050,
@@ -189110,7 +189176,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "interlir-mnt",
-      "lastSeenOn": "2026-12-21T00:28:18.996Z"
+      "lastSeenOn": "2026-12-28T00:00:55.185Z"
     },
     {
       "asn": 216050,
@@ -189121,7 +189187,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "interlir-mnt",
-      "lastSeenOn": "2026-12-21T00:28:19.228Z"
+      "lastSeenOn": "2026-12-28T00:00:55.222Z"
     },
     {
       "asn": 174,
@@ -189165,7 +189231,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "netutils-mnt",
-      "lastSeenOn": "2026-12-21T00:28:19.126Z"
+      "lastSeenOn": "2026-12-28T00:00:55.111Z"
     },
     {
       "asn": 174,
@@ -189187,7 +189253,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "netutils-mnt",
-      "lastSeenOn": "2026-12-21T00:28:18.982Z"
+      "lastSeenOn": "2026-12-28T00:00:55.035Z"
     },
     {
       "asn": 62352,
@@ -189209,7 +189275,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "interlir-mnt",
-      "lastSeenOn": "2026-12-21T00:28:18.99Z"
+      "lastSeenOn": "2026-12-28T00:00:55.17Z"
     },
     {
       "asn": null,
@@ -189352,7 +189418,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "netutils-mnt",
-      "lastSeenOn": "2026-12-21T00:28:19.188Z"
+      "lastSeenOn": "2026-12-28T00:00:55.126Z"
     },
     {
       "asn": 174,
@@ -189396,7 +189462,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "netutils-mnt",
-      "lastSeenOn": "2026-12-21T00:28:19.154Z"
+      "lastSeenOn": "2026-12-28T00:00:55.128Z"
     },
     {
       "asn": 174,
@@ -189429,7 +189495,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "netutils-mnt",
-      "lastSeenOn": "2026-12-21T00:28:19.225Z"
+      "lastSeenOn": "2026-12-28T00:00:55.22Z"
     },
     {
       "asn": 201060,
@@ -189473,7 +189539,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "netutils-mnt",
-      "lastSeenOn": "2026-12-21T00:28:19.241Z"
+      "lastSeenOn": "2026-12-28T00:00:55.242Z"
     },
     {
       "asn": 39944,
@@ -189506,7 +189572,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "netutils-mnt",
-      "lastSeenOn": "2026-12-21T00:28:19.152Z"
+      "lastSeenOn": "2026-12-28T00:00:55.115Z"
     },
     {
       "asn": 216050,
@@ -189517,7 +189583,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "ua-lanplusnet-1-mnt",
-      "lastSeenOn": "2026-12-21T00:28:19.004Z"
+      "lastSeenOn": "2026-12-28T00:00:55.03Z"
     },
     {
       "asn": 174,
@@ -189539,7 +189605,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "netutils-mnt",
-      "lastSeenOn": "2026-12-21T00:28:18.987Z"
+      "lastSeenOn": "2026-12-28T00:00:55.064Z"
     },
     {
       "asn": 135175,
@@ -189561,7 +189627,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "ua-lanplusnet-1-mnt",
-      "lastSeenOn": "2026-12-21T00:28:19.023Z"
+      "lastSeenOn": "2026-12-28T00:00:55.054Z"
     },
     {
       "asn": 16633,
@@ -189638,7 +189704,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "netutils-mnt",
-      "lastSeenOn": "2026-12-21T00:28:18.992Z"
+      "lastSeenOn": "2026-12-28T00:00:55.045Z"
     },
     {
       "asn": 216050,
@@ -189649,7 +189715,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "ua-lanplusnet-1-mnt",
-      "lastSeenOn": "2026-12-21T00:28:19.041Z"
+      "lastSeenOn": "2026-12-28T00:00:55.043Z"
     },
     {
       "asn": 174,
@@ -189704,7 +189770,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "netutils-mnt",
-      "lastSeenOn": "2026-12-21T00:28:19.247Z"
+      "lastSeenOn": "2026-12-28T00:00:55.267Z"
     },
     {
       "asn": 10991,
@@ -189726,7 +189792,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "netutils-mnt",
-      "lastSeenOn": "2026-12-21T00:28:19.194Z"
+      "lastSeenOn": "2026-12-28T00:00:55.152Z"
     },
     {
       "asn": 174,
@@ -189748,7 +189814,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "netutils-mnt",
-      "lastSeenOn": "2026-12-21T00:28:19.159Z"
+      "lastSeenOn": "2026-12-28T00:00:55.139Z"
     },
     {
       "asn": 202766,
@@ -189770,7 +189836,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "netutils-mnt",
-      "lastSeenOn": "2026-12-21T00:28:19.207Z"
+      "lastSeenOn": "2026-12-28T00:00:55.203Z"
     },
     {
       "asn": 174,
@@ -189803,7 +189869,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "netutils-mnt",
-      "lastSeenOn": "2026-12-21T00:28:19.2Z"
+      "lastSeenOn": "2026-12-28T00:00:55.179Z"
     },
     {
       "asn": 53985,
@@ -189825,7 +189891,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "netutils-mnt",
-      "lastSeenOn": "2026-12-21T00:28:19.168Z"
+      "lastSeenOn": "2026-12-28T00:00:55.159Z"
     },
     {
       "asn": 43054,
@@ -189858,7 +189924,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "netutils-mnt",
-      "lastSeenOn": "2026-12-21T00:28:19.219Z"
+      "lastSeenOn": "2026-12-28T00:00:55.23Z"
     },
     {
       "asn": 16633,
@@ -189880,7 +189946,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "netutils-mnt",
-      "lastSeenOn": "2026-12-21T00:28:19.207Z"
+      "lastSeenOn": "2026-12-28T00:00:55.165Z"
     },
     {
       "asn": 22359,
@@ -190023,7 +190089,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "netutils-mnt",
-      "lastSeenOn": "2026-12-21T00:28:19.254Z"
+      "lastSeenOn": "2026-12-28T00:00:55.281Z"
     },
     {
       "asn": 213094,
@@ -190111,7 +190177,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "netutils-mnt",
-      "lastSeenOn": "2026-12-21T00:28:19.16Z"
+      "lastSeenOn": "2026-12-28T00:00:55.155Z"
     },
     {
       "asn": 174,
@@ -190144,7 +190210,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "netutils-mnt",
-      "lastSeenOn": "2026-12-21T00:28:18.998Z"
+      "lastSeenOn": "2026-12-28T00:00:55.067Z"
     },
     {
       "asn": 174,
@@ -190166,7 +190232,7 @@
       "totalIps": 1022,
       "countryCode": 440,
       "maintainer": "interlir-mnt",
-      "lastSeenOn": "2026-12-21T00:28:19.059Z"
+      "lastSeenOn": "2026-12-28T00:00:55.053Z"
     },
     {
       "asn": 215468,
@@ -190232,7 +190298,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "netutils-mnt",
-      "lastSeenOn": "2026-12-21T00:28:19.046Z"
+      "lastSeenOn": "2026-12-28T00:00:55.094Z"
     },
     {
       "asn": 216050,
@@ -190243,7 +190309,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "netutils-mnt",
-      "lastSeenOn": "2026-12-21T00:28:19.099Z"
+      "lastSeenOn": "2026-12-28T00:00:55.141Z"
     },
     {
       "asn": 44706,
@@ -190309,7 +190375,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "netutils-mnt",
-      "lastSeenOn": "2026-12-21T00:28:19.215Z"
+      "lastSeenOn": "2026-12-28T00:00:55.197Z"
     },
     {
       "asn": 174,
@@ -190342,7 +190408,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "netutils-mnt",
-      "lastSeenOn": "2026-12-21T00:28:19.167Z"
+      "lastSeenOn": "2026-12-28T00:00:55.171Z"
     },
     {
       "asn": 174,
@@ -190386,7 +190452,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "netutils-mnt",
-      "lastSeenOn": "2026-12-21T00:28:19.184Z"
+      "lastSeenOn": "2026-12-28T00:00:55.165Z"
     },
     {
       "asn": 174,
@@ -190441,7 +190507,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "interlir-mnt",
-      "lastSeenOn": "2026-12-21T00:28:18.945Z"
+      "lastSeenOn": "2026-12-28T00:00:55.006Z"
     },
     {
       "asn": 8903,
@@ -190485,7 +190551,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "netutils-mnt",
-      "lastSeenOn": "2026-12-21T00:28:19.222Z"
+      "lastSeenOn": "2026-12-28T00:00:55.214Z"
     },
     {
       "asn": 216050,
@@ -190496,7 +190562,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "netutils-mnt",
-      "lastSeenOn": "2026-12-21T00:28:19.073Z"
+      "lastSeenOn": "2026-12-28T00:00:55.118Z"
     },
     {
       "asn": 174,
@@ -190540,7 +190606,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "netutils-mnt",
-      "lastSeenOn": "2026-12-21T00:28:19.25Z"
+      "lastSeenOn": "2026-12-28T00:00:55.189Z"
     },
     {
       "asn": 209703,
@@ -190606,7 +190672,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "netutils-mnt",
-      "lastSeenOn": "2026-12-21T00:28:19.194Z"
+      "lastSeenOn": "2026-12-28T00:00:55.18Z"
     },
     {
       "asn": 174,
@@ -190672,7 +190738,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "interlir-mnt",
-      "lastSeenOn": "2026-12-21T00:28:18.954Z"
+      "lastSeenOn": "2026-12-28T00:00:55.021Z"
     },
     {
       "asn": 215596,
@@ -190727,7 +190793,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "interlir-mnt",
-      "lastSeenOn": "2026-12-21T00:28:18.961Z"
+      "lastSeenOn": "2026-12-28T00:00:55.046Z"
     },
     {
       "asn": 209242,
@@ -190760,7 +190826,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "netutils-mnt",
-      "lastSeenOn": "2026-12-21T00:28:19.239Z"
+      "lastSeenOn": "2026-12-28T00:00:55.266Z"
     },
     {
       "asn": 44521,
@@ -190782,7 +190848,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "netutils-mnt",
-      "lastSeenOn": "2026-12-21T00:28:19.245Z"
+      "lastSeenOn": "2026-12-28T00:00:55.278Z"
     },
     {
       "asn": 174,
@@ -190804,7 +190870,7 @@
       "totalIps": 254,
       "countryCode": 440,
       "maintainer": "interlir-mnt",
-      "lastSeenOn": "2026-12-21T00:28:18.966Z"
+      "lastSeenOn": "2026-12-28T00:00:55.021Z"
     },
     {
       "asn": 14360,
@@ -224387,7 +224453,7 @@
       "totalIps": 254,
       "countryCode": 36,
       "maintainer": "BITE-NOC",
-      "lastSeenOn": "2026-12-21T00:05:02.724Z"
+      "lastSeenOn": "2026-12-28T00:00:38.298Z"
     },
     {
       "asn": 147049,
@@ -224398,7 +224464,7 @@
       "totalIps": 254,
       "countryCode": 36,
       "maintainer": "de-stumpner-1-mnt",
-      "lastSeenOn": "2026-12-21T00:05:02.229Z"
+      "lastSeenOn": "2026-12-28T00:00:38.07Z"
     },
     {
       "asn": 147049,
@@ -224409,7 +224475,7 @@
       "totalIps": 254,
       "countryCode": 36,
       "maintainer": "BITE-NOC",
-      "lastSeenOn": "2026-12-21T00:05:02.683Z"
+      "lastSeenOn": "2026-12-28T00:00:38.258Z"
     },
     {
       "asn": 147049,
@@ -224442,7 +224508,7 @@
       "totalIps": 254,
       "countryCode": 36,
       "maintainer": "BITE-NOC",
-      "lastSeenOn": "2026-12-21T00:05:02.842Z"
+      "lastSeenOn": "2026-12-28T00:00:38.289Z"
     },
     {
       "asn": 147049,
@@ -224453,7 +224519,7 @@
       "totalIps": 254,
       "countryCode": 36,
       "maintainer": "de-stumpner-1-mnt",
-      "lastSeenOn": "2026-12-21T00:05:02.391Z"
+      "lastSeenOn": "2026-12-28T00:00:38.143Z"
     },
     {
       "asn": 147049,
@@ -224464,7 +224530,7 @@
       "totalIps": 254,
       "countryCode": 36,
       "maintainer": "BITE-NOC",
-      "lastSeenOn": "2026-12-21T00:05:02.858Z"
+      "lastSeenOn": "2026-12-28T00:00:38.306Z"
     },
     {
       "asn": 147049,
@@ -224475,7 +224541,7 @@
       "totalIps": 254,
       "countryCode": 36,
       "maintainer": "BITE-NOC",
-      "lastSeenOn": "2026-12-21T00:05:02.865Z"
+      "lastSeenOn": "2026-12-28T00:00:38.33Z"
     },
     {
       "asn": 27064,
@@ -224497,7 +224563,7 @@
       "totalIps": 254,
       "countryCode": 36,
       "maintainer": "de-buechvps1-1-mnt",
-      "lastSeenOn": "2026-12-21T00:05:02.444Z"
+      "lastSeenOn": "2026-12-28T00:00:38.106Z"
     },
     {
       "asn": 147049,
@@ -224508,7 +224574,7 @@
       "totalIps": 254,
       "countryCode": 36,
       "maintainer": "BITE-NOC",
-      "lastSeenOn": "2026-12-21T00:05:02.835Z"
+      "lastSeenOn": "2026-12-28T00:00:38.266Z"
     },
     {
       "asn": 147049,
@@ -224519,7 +224585,7 @@
       "totalIps": 254,
       "countryCode": 36,
       "maintainer": "TERRATRANSIT-MNT",
-      "lastSeenOn": "2026-12-21T00:05:02.886Z"
+      "lastSeenOn": "2026-12-28T00:00:38.364Z"
     },
     {
       "asn": 147049,
@@ -224541,7 +224607,7 @@
       "totalIps": 254,
       "countryCode": 36,
       "maintainer": "de-stumpner-1-mnt",
-      "lastSeenOn": "2026-12-21T00:05:02.596Z"
+      "lastSeenOn": "2026-12-28T00:00:38.227Z"
     },
     {
       "asn": 147049,
@@ -224552,7 +224618,7 @@
       "totalIps": 254,
       "countryCode": 36,
       "maintainer": "BITE-NOC",
-      "lastSeenOn": "2026-12-21T00:05:02.75Z"
+      "lastSeenOn": "2026-12-28T00:00:38.311Z"
     },
     {
       "asn": 749,
@@ -224618,7 +224684,7 @@
       "totalIps": 254,
       "countryCode": 36,
       "maintainer": "TERRATRANSIT-MNT",
-      "lastSeenOn": "2026-12-21T00:05:02.878Z"
+      "lastSeenOn": "2026-12-28T00:00:38.347Z"
     },
     {
       "asn": 147049,
@@ -224629,7 +224695,7 @@
       "totalIps": 254,
       "countryCode": 36,
       "maintainer": "BITE-NOC",
-      "lastSeenOn": "2026-12-21T00:05:02.697Z"
+      "lastSeenOn": "2026-12-28T00:00:38.28Z"
     },
     {
       "asn": 749,
@@ -224684,7 +224750,7 @@
       "totalIps": 254,
       "countryCode": 36,
       "maintainer": "de-kis2-1-mnt",
-      "lastSeenOn": "2026-12-21T00:05:02.669Z"
+      "lastSeenOn": "2026-12-28T00:00:38.238Z"
     },
     {
       "asn": 749,
@@ -227181,7 +227247,7 @@
       "totalIps": 254,
       "countryCode": 364,
       "maintainer": "lir-ir-rahkarha-1-MNT",
-      "lastSeenOn": "2026-12-21T00:07:45.474Z"
+      "lastSeenOn": "2026-12-28T00:00:31.45Z"
     },
     {
       "asn": 749,
@@ -2199977,105 +2200043,6 @@
       "countryCode": 410,
       "maintainer": "",
       "lastSeenOn": "2026-12-14T13:28:50.942Z"
-    },
-    {
-      "asn": 38676,
-      "owner": "FLEXNET-AS-KR flexnetworks",
-      "ipVersion": 4,
-      "ipStart": "203.173.123.0",
-      "ipEnd": "203.173.125.255",
-      "totalIps": 767,
-      "countryCode": 410,
-      "maintainer": "",
-      "lastSeenOn": "2026-12-14T13:28:50.925Z"
-    },
-    {
-      "asn": 38676,
-      "owner": "FLEXNET-AS-KR flexnetworks",
-      "ipVersion": 4,
-      "ipStart": "203.173.126.0",
-      "ipEnd": "203.173.127.255",
-      "totalIps": 511,
-      "countryCode": 410,
-      "maintainer": "",
-      "lastSeenOn": "2026-12-14T13:28:50.927Z"
-    },
-    {
-      "asn": 9500,
-      "owner": "ONENZ-TRANSIT-AS One New Zealand Group Limited",
-      "ipVersion": 4,
-      "ipStart": "203.173.128.0",
-      "ipEnd": "203.173.255.255",
-      "totalIps": 32767,
-      "countryCode": 554,
-      "maintainer": "",
-      "lastSeenOn": "2026-12-14T13:28:50.93Z"
-    },
-    {
-      "asn": 0,
-      "owner": "Not routed",
-      "ipVersion": 4,
-      "ipStart": "203.174.0.0",
-      "ipEnd": "203.174.3.255",
-      "totalIps": 1023,
-      "countryCode": null,
-      "maintainer": "",
-      "lastSeenOn": "2026-12-14T13:28:50.928Z"
-    },
-    {
-      "asn": 58519,
-      "owner": "CHINATELECOM-CTCLOUD Cloud Computing Corporation",
-      "ipVersion": 4,
-      "ipStart": "203.174.4.0",
-      "ipEnd": "203.174.4.255",
-      "totalIps": 255,
-      "countryCode": 156,
-      "maintainer": "",
-      "lastSeenOn": "2026-12-14T13:28:50.939Z"
-    },
-    {
-      "asn": 133798,
-      "owner": "SMARTFREN-AS-ID PT. Smartfren Telecom, Tbk",
-      "ipVersion": 4,
-      "ipStart": "203.174.5.0",
-      "ipEnd": "203.174.5.255",
-      "totalIps": 255,
-      "countryCode": 360,
-      "maintainer": "",
-      "lastSeenOn": "2026-12-14T13:28:50.936Z"
-    },
-    {
-      "asn": 0,
-      "owner": "Not routed",
-      "ipVersion": 4,
-      "ipStart": "203.174.6.0",
-      "ipEnd": "203.174.6.255",
-      "totalIps": 255,
-      "countryCode": null,
-      "maintainer": "",
-      "lastSeenOn": "2026-12-14T13:28:50.941Z"
-    },
-    {
-      "asn": 38834,
-      "owner": "NVIDIA-BANGALORE-AP NVIDIA-BANGALORE",
-      "ipVersion": 4,
-      "ipStart": "203.174.7.0",
-      "ipEnd": "203.174.7.255",
-      "totalIps": 255,
-      "countryCode": 156,
-      "maintainer": "",
-      "lastSeenOn": "2026-12-14T13:28:50.938Z"
-    },
-    {
-      "asn": 24523,
-      "owner": "ORION-AS-ID Orion Cyber Internet",
-      "ipVersion": 4,
-      "ipStart": "203.174.8.0",
-      "ipEnd": "203.174.15.255",
-      "totalIps": 2047,
-      "countryCode": 360,
-      "maintainer": "",
-      "lastSeenOn": "2026-12-14T13:28:50.939Z"
     }
   ],
   "index": 2

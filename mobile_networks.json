@@ -1893,6 +1893,26 @@
     "countryCode": 76,
     "isoCode2": "BR",
     "mcc": 724,
+    "mnc": 70,
+    "mccMnc": 72470,
+    "network": "Iez! Telecom Ltda.",
+    "countryName": "Brazil",
+    "iso": 76
+  },
+  {
+    "countryCode": 76,
+    "isoCode2": "BR",
+    "mcc": 724,
+    "mnc": 70,
+    "mccMnc": 72470,
+    "network": "Iez! Telecom Ltda.",
+    "countryName": "Brazil",
+    "iso": 76
+  },
+  {
+    "countryCode": 76,
+    "isoCode2": "BR",
+    "mcc": 724,
     "mnc": 54,
     "mccMnc": 72454,
     "network": "PORTO SEGURO TELECOMUNICAÇÔES",
@@ -7043,6 +7063,16 @@
     "countryCode": 434,
     "isoCode2": "LY",
     "mcc": 606,
+    "mnc": 8,
+    "mccMnc": 60608,
+    "network": "Libya Telecom & Technology (LTT)",
+    "countryName": "Libya",
+    "iso": 434
+  },
+  {
+    "countryCode": 434,
+    "isoCode2": "LY",
+    "mcc": 606,
     "mnc": 6,
     "mccMnc": 60606,
     "network": "Hatef Libya",
@@ -8276,6 +8306,16 @@
     "mnc": 88,
     "mccMnc": 51588,
     "network": "Next Mobile Inc.",
+    "countryName": "Philippines",
+    "iso": 608
+  },
+  {
+    "countryCode": 608,
+    "isoCode2": "PH",
+    "mcc": 515,
+    "mnc": 66,
+    "mccMnc": 51566,
+    "network": "DITO",
     "countryName": "Philippines",
     "iso": 608
   },
@@ -9973,6 +10013,36 @@
     "countryCode": 50,
     "isoCode2": "BD",
     "mcc": 470,
+    "mnc": 8,
+    "mccMnc": 47008,
+    "network": "Banglalink Digital Communications Ltd.",
+    "countryName": "Bangladesh",
+    "iso": 50
+  },
+  {
+    "countryCode": 50,
+    "isoCode2": "BD",
+    "mcc": 470,
+    "mnc": 8,
+    "mccMnc": 47008,
+    "network": "Banglalink Digital Communications Ltd.",
+    "countryName": "Bangladesh",
+    "iso": 50
+  },
+  {
+    "countryCode": 50,
+    "isoCode2": "BD",
+    "mcc": 470,
+    "mnc": 8,
+    "mccMnc": 47008,
+    "network": "Banglalink Digital Communications Ltd.",
+    "countryName": "Bangladesh",
+    "iso": 50
+  },
+  {
+    "countryCode": 50,
+    "isoCode2": "BD",
+    "mcc": 470,
     "mnc": 7,
     "mccMnc": 47007,
     "network": "Bharti Airtel Bangladesh Ltd.",
@@ -10398,6 +10468,36 @@
     "network": "Far EasTone Telecommunications Co Ltd",
     "countryName": "Taiwan",
     "iso": 158
+  },
+  {
+    "countryCode": 156,
+    "isoCode2": "CN",
+    "mcc": 460,
+    "mnc": 24,
+    "mccMnc": 46024,
+    "network": "China Mobile",
+    "countryName": "China",
+    "iso": 156
+  },
+  {
+    "countryCode": 156,
+    "isoCode2": "CN",
+    "mcc": 460,
+    "mnc": 24,
+    "mccMnc": 46024,
+    "network": "China Mobile",
+    "countryName": "China",
+    "iso": 156
+  },
+  {
+    "countryCode": 156,
+    "isoCode2": "CN",
+    "mcc": 460,
+    "mnc": 24,
+    "mccMnc": 46024,
+    "network": "China Mobile",
+    "countryName": "China",
+    "iso": 156
   },
   {
     "countryCode": 156,
@@ -13953,6 +14053,26 @@
     "countryCode": 682,
     "isoCode2": "SA",
     "mcc": 420,
+    "mnc": 10,
+    "mccMnc": 42010,
+    "network": "RedBull",
+    "countryName": "Saudi Arabia",
+    "iso": 682
+  },
+  {
+    "countryCode": 682,
+    "isoCode2": "SA",
+    "mcc": 420,
+    "mnc": 9,
+    "mccMnc": 42009,
+    "network": "Salam",
+    "countryName": "Saudi Arabia",
+    "iso": 682
+  },
+  {
+    "countryCode": 682,
+    "isoCode2": "SA",
+    "mcc": 420,
     "mnc": 7,
     "mccMnc": 42007,
     "network": "Zain",
@@ -17465,7 +17585,7 @@
     "mcc": 366,
     "mnc": 110,
     "mccMnc": 366110,
-    "network": "Cable &  Wireless",
+    "network": "Cable & Wireless",
     "countryName": "Dominica",
     "iso": 212
   },
@@ -17765,7 +17885,7 @@
     "mcc": 358,
     "mnc": 110,
     "mccMnc": 358110,
-    "network": "Cable &  Wireless",
+    "network": "Cable & Wireless",
     "countryName": "Saint Lucia",
     "iso": 662
   },
@@ -19245,7 +19365,7 @@
     "mcc": 313,
     "mnc": 110,
     "mccMnc": 313110,
-    "network": "700 MHz Public Safety Broadband",
+    "network": "700 MHz Public Safety Broadband",
     "countryName": "United States",
     "iso": 840
   },
@@ -19255,7 +19375,7 @@
     "mcc": 313,
     "mnc": 100,
     "mccMnc": 313100,
-    "network": "700 MHz Public Safety Broadband",
+    "network": "700 MHz Public Safety Broadband",
     "countryName": "United States",
     "iso": 840
   },
@@ -26403,6 +26523,16 @@
     "countryCode": 372,
     "isoCode2": "IE",
     "mcc": 272,
+    "mnc": 27,
+    "mccMnc": 27227,
+    "network": "1GLOBAL",
+    "countryName": "Ireland",
+    "iso": 372
+  },
+  {
+    "countryCode": 372,
+    "isoCode2": "IE",
+    "mcc": 272,
     "mnc": 21,
     "mccMnc": 27221,
     "network": "Net Feasa Limited",
@@ -26726,6 +26856,16 @@
     "mnc": 11,
     "mccMnc": 26811,
     "network": "Compatel, Limited",
+    "countryName": "Portugal",
+    "iso": 620
+  },
+  {
+    "countryCode": 620,
+    "isoCode2": "PT",
+    "mcc": 268,
+    "mnc": 8,
+    "mccMnc": 26808,
+    "network": "Telecomunicações Móveis Nacionais",
     "countryName": "Portugal",
     "iso": 620
   },
@@ -30253,6 +30393,16 @@
     "countryCode": 208,
     "isoCode2": "DK",
     "mcc": 238,
+    "mnc": 88,
+    "mccMnc": 23888,
+    "network": "Cobira ApS",
+    "countryName": "Denmark",
+    "iso": 208
+  },
+  {
+    "countryCode": 208,
+    "isoCode2": "DK",
+    "mcc": 238,
     "mnc": 77,
     "mccMnc": 23877,
     "network": "Telenor Denmark",
@@ -32328,6 +32478,16 @@
     "network": "Swisscom AG",
     "countryName": "Switzerland",
     "iso": 756
+  },
+  {
+    "countryCode": 642,
+    "isoCode2": "RO",
+    "mcc": 226,
+    "mnc": 30,
+    "mccMnc": 22630,
+    "network": "Serviciul de Telecomunicatii Speciale",
+    "countryName": "Romania",
+    "iso": 642
   },
   {
     "countryCode": 642,
